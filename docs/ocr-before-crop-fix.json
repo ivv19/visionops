@@ -1,0 +1,858 @@
+{
+  "scope": "离线触屏模拟，按标注区域逐行识别。NFKC 规范化后移除空白并忽略大小写，空结果计入总数。通过标记仅表示流程验收通过，识别统计仅适用于这些样片。人工修改值仅用于验证导出。",
+  "html": "VisionOps.html",
+  "sha256": "0482e4034b70ccb094cf040a3eb33efe3dd28c3fae79af025d31a973c970c7f5",
+  "sources": "public/demo/field-cases/sources.json",
+  "photos": [
+    {
+      "file": "equipment-01.webp",
+      "name": "电机铭牌.webp",
+      "title": "Motor nameplate Malmbergs",
+      "credit": "Olgailga2",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Motor_nameplate_Malmbergs.jpg",
+      "changes": "缩放并转码为 WebP",
+      "sha256": "483ba1feda71150847cbd30bef1a6944815c05262038a23f5ee3d979ae6cc90d"
+    },
+    {
+      "file": "equipment-02.webp",
+      "name": "机件铭牌（模拟低照度）.webp",
+      "title": "Motor Nameplate",
+      "credit": "tony_duell",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Motor_Nameplate.jpg",
+      "changes": "缩放并转码为 WebP，额外压暗以模拟低照度",
+      "sha256": "13e2c751a6f55961552dc54e548973f344ca9cf6e1b706826ce10f4445480ba1"
+    },
+    {
+      "file": "equipment-04.webp",
+      "name": "制动管压力表.webp",
+      "title": "Pressure gauge of brake pipe",
+      "credit": "Fumikas Sagisavas",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pressure_gauge_of_brake_pipe.jpg",
+      "changes": "缩放并转码为 WebP",
+      "sha256": "78b46c9cc4d0dd0c06481cb8b6075ae2162c8cefe36e274c56b43b103a5d4c83"
+    }
+  ],
+  "benchmark": "scripts/benchmark-ocr-lines.json",
+  "benchmarkSha256": "65acb8253f1ba58e9851b6c58a8080bd3ce178fbb07062552db9da694d63ef7b",
+  "runs": [
+    {
+      "engine": "chromium",
+      "passed": true,
+      "version": "151.0.7922.34",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "total": 14,
+      "exactMatches": 11,
+      "empty": 0,
+      "failures": [
+        {
+          "file": "equipment-02.webp",
+          "field": "机件品牌",
+          "region": {
+            "x": 0.190625,
+            "y": 0.397222,
+            "width": 0.735417,
+            "height": 0.076389
+          },
+          "expected": "ELECTROLUX",
+          "prefilled": false,
+          "text": "EeELLecTROLUX",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "file": "equipment-02.webp",
+          "field": "电压数值",
+          "region": {
+            "x": 0.716667,
+            "y": 0.463889,
+            "width": 0.151042,
+            "height": 0.068056
+          },
+          "expected": "110",
+          "prefilled": false,
+          "text": "10",
+          "confidence": "71",
+          "exact": false
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "英文名称次行",
+          "region": {
+            "x": 0.423958,
+            "y": 0.869444,
+            "width": 0.115625,
+            "height": 0.044444
+          },
+          "expected": "BRAKE PIPE",
+          "prefilled": false,
+          "text": "BRAKE P| pE",
+          "confidence": "84",
+          "exact": false
+        }
+      ],
+      "results": [
+        {
+          "file": "equipment-01.webp",
+          "field": "电机品牌",
+          "region": {
+            "x": 0.04375,
+            "y": 0.127907,
+            "width": 0.722917,
+            "height": 0.205426
+          },
+          "expected": "MALMBERGS",
+          "prefilled": true,
+          "text": "MALMBERGS",
+          "confidence": "91",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "机座型号",
+          "region": {
+            "x": 0.273958,
+            "y": 0.474806,
+            "width": 0.172917,
+            "height": 0.087209
+          },
+          "expected": "MS 711-2",
+          "prefilled": true,
+          "text": "MS 711-2",
+          "confidence": "93",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "功率（千瓦）",
+          "region": {
+            "x": 0.138542,
+            "y": 0.577519,
+            "width": 0.186458,
+            "height": 0.087209
+          },
+          "expected": "kW 0.37",
+          "prefilled": true,
+          "text": "kW 0.37",
+          "confidence": "89",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "防护等级",
+          "region": {
+            "x": 0.614583,
+            "y": 0.581395,
+            "width": 0.114583,
+            "height": 0.081395
+          },
+          "expected": "IP 55",
+          "prefilled": false,
+          "text": "IP 55",
+          "confidence": "76",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "转速",
+          "region": {
+            "x": 0.05,
+            "y": 0.682171,
+            "width": 0.246875,
+            "height": 0.081395
+          },
+          "expected": "RPM 2730",
+          "prefilled": false,
+          "text": "RPM 2730",
+          "confidence": "72",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "频率",
+          "region": {
+            "x": 0.370833,
+            "y": 0.682171,
+            "width": 0.172917,
+            "height": 0.081395
+          },
+          "expected": "Hz 50",
+          "prefilled": true,
+          "text": "Hz 50",
+          "confidence": "91",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "电压数值",
+          "region": {
+            "x": 0.136458,
+            "y": 0.782946,
+            "width": 0.160417,
+            "height": 0.083333
+          },
+          "expected": "230/400",
+          "prefilled": true,
+          "text": "230/400",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "出厂编号",
+          "region": {
+            "x": 0.695833,
+            "y": 0.786822,
+            "width": 0.217708,
+            "height": 0.083333
+          },
+          "expected": "1212073091",
+          "prefilled": true,
+          "text": "1212073091",
+          "confidence": "89",
+          "exact": true
+        },
+        {
+          "file": "equipment-02.webp",
+          "field": "机件品牌",
+          "region": {
+            "x": 0.190625,
+            "y": 0.397222,
+            "width": 0.735417,
+            "height": 0.076389
+          },
+          "expected": "ELECTROLUX",
+          "prefilled": false,
+          "text": "EeELLecTROLUX",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "file": "equipment-02.webp",
+          "field": "机件型号",
+          "region": {
+            "x": 0.398958,
+            "y": 0.472222,
+            "width": 0.219792,
+            "height": 0.069444
+          },
+          "expected": "KER 4",
+          "prefilled": true,
+          "text": "KER 4",
+          "confidence": "91",
+          "exact": true
+        },
+        {
+          "file": "equipment-02.webp",
+          "field": "电压数值",
+          "region": {
+            "x": 0.716667,
+            "y": 0.463889,
+            "width": 0.151042,
+            "height": 0.068056
+          },
+          "expected": "110",
+          "prefilled": false,
+          "text": "10",
+          "confidence": "71",
+          "exact": false
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "表盘上方刻度",
+          "region": {
+            "x": 0.421875,
+            "y": 0.205556,
+            "width": 0.038542,
+            "height": 0.038889
+          },
+          "expected": "400",
+          "prefilled": false,
+          "text": "400",
+          "confidence": "83",
+          "exact": true
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "英文名称首行",
+          "region": {
+            "x": 0.395833,
+            "y": 0.819444,
+            "width": 0.175,
+            "height": 0.05
+          },
+          "expected": "PRESSURE GAUGE OF",
+          "prefilled": true,
+          "text": "PRESSURE GAUGE oF",
+          "confidence": "91",
+          "exact": true
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "英文名称次行",
+          "region": {
+            "x": 0.423958,
+            "y": 0.869444,
+            "width": 0.115625,
+            "height": 0.044444
+          },
+          "expected": "BRAKE PIPE",
+          "prefilled": false,
+          "text": "BRAKE P| pE",
+          "confidence": "84",
+          "exact": false
+        }
+      ],
+      "csv": {
+        "filename": "VisionOps-读数表.csv",
+        "rows": 1,
+        "file": "equipment-04.webp",
+        "field": "手工核对值",
+        "value": "TEST-007"
+      }
+    },
+    {
+      "engine": "firefox",
+      "passed": true,
+      "version": "159.0",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "total": 14,
+      "exactMatches": 12,
+      "empty": 0,
+      "failures": [
+        {
+          "file": "equipment-02.webp",
+          "field": "电压数值",
+          "region": {
+            "x": 0.716667,
+            "y": 0.463889,
+            "width": 0.151042,
+            "height": 0.068056
+          },
+          "expected": "110",
+          "prefilled": false,
+          "text": "eX",
+          "confidence": "20",
+          "exact": false
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "英文名称次行",
+          "region": {
+            "x": 0.423958,
+            "y": 0.869444,
+            "width": 0.115625,
+            "height": 0.044444
+          },
+          "expected": "BRAKE PIPE",
+          "prefilled": false,
+          "text": "BRAKE P| pE",
+          "confidence": "80",
+          "exact": false
+        }
+      ],
+      "results": [
+        {
+          "file": "equipment-01.webp",
+          "field": "电机品牌",
+          "region": {
+            "x": 0.04375,
+            "y": 0.127907,
+            "width": 0.722917,
+            "height": 0.205426
+          },
+          "expected": "MALMBERGS",
+          "prefilled": true,
+          "text": "MALMBERGS",
+          "confidence": "91",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "机座型号",
+          "region": {
+            "x": 0.273958,
+            "y": 0.474806,
+            "width": 0.172917,
+            "height": 0.087209
+          },
+          "expected": "MS 711-2",
+          "prefilled": true,
+          "text": "MS 711-2",
+          "confidence": "94",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "功率（千瓦）",
+          "region": {
+            "x": 0.138542,
+            "y": 0.577519,
+            "width": 0.186458,
+            "height": 0.087209
+          },
+          "expected": "kW 0.37",
+          "prefilled": true,
+          "text": "kW 0.37",
+          "confidence": "88",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "防护等级",
+          "region": {
+            "x": 0.614583,
+            "y": 0.581395,
+            "width": 0.114583,
+            "height": 0.081395
+          },
+          "expected": "IP 55",
+          "prefilled": false,
+          "text": "IP 55",
+          "confidence": "78",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "转速",
+          "region": {
+            "x": 0.05,
+            "y": 0.682171,
+            "width": 0.246875,
+            "height": 0.081395
+          },
+          "expected": "RPM 2730",
+          "prefilled": false,
+          "text": "RPM 2730",
+          "confidence": "70",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "频率",
+          "region": {
+            "x": 0.370833,
+            "y": 0.682171,
+            "width": 0.172917,
+            "height": 0.081395
+          },
+          "expected": "Hz 50",
+          "prefilled": true,
+          "text": "Hz 50",
+          "confidence": "91",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "电压数值",
+          "region": {
+            "x": 0.136458,
+            "y": 0.782946,
+            "width": 0.160417,
+            "height": 0.083333
+          },
+          "expected": "230/400",
+          "prefilled": true,
+          "text": "230/400",
+          "confidence": "94",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "出厂编号",
+          "region": {
+            "x": 0.695833,
+            "y": 0.786822,
+            "width": 0.217708,
+            "height": 0.083333
+          },
+          "expected": "1212073091",
+          "prefilled": true,
+          "text": "1212073091",
+          "confidence": "95",
+          "exact": true
+        },
+        {
+          "file": "equipment-02.webp",
+          "field": "机件品牌",
+          "region": {
+            "x": 0.190625,
+            "y": 0.397222,
+            "width": 0.735417,
+            "height": 0.076389
+          },
+          "expected": "ELECTROLUX",
+          "prefilled": true,
+          "text": "ELECTROLUX",
+          "confidence": "90",
+          "exact": true
+        },
+        {
+          "file": "equipment-02.webp",
+          "field": "机件型号",
+          "region": {
+            "x": 0.398958,
+            "y": 0.472222,
+            "width": 0.219792,
+            "height": 0.069444
+          },
+          "expected": "KER 4",
+          "prefilled": true,
+          "text": "KER 4",
+          "confidence": "91",
+          "exact": true
+        },
+        {
+          "file": "equipment-02.webp",
+          "field": "电压数值",
+          "region": {
+            "x": 0.716667,
+            "y": 0.463889,
+            "width": 0.151042,
+            "height": 0.068056
+          },
+          "expected": "110",
+          "prefilled": false,
+          "text": "eX",
+          "confidence": "20",
+          "exact": false
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "表盘上方刻度",
+          "region": {
+            "x": 0.421875,
+            "y": 0.205556,
+            "width": 0.038542,
+            "height": 0.038889
+          },
+          "expected": "400",
+          "prefilled": true,
+          "text": "400",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "英文名称首行",
+          "region": {
+            "x": 0.395833,
+            "y": 0.819444,
+            "width": 0.175,
+            "height": 0.05
+          },
+          "expected": "PRESSURE GAUGE OF",
+          "prefilled": true,
+          "text": "PRESSURE GAUGE oF",
+          "confidence": "91",
+          "exact": true
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "英文名称次行",
+          "region": {
+            "x": 0.423958,
+            "y": 0.869444,
+            "width": 0.115625,
+            "height": 0.044444
+          },
+          "expected": "BRAKE PIPE",
+          "prefilled": false,
+          "text": "BRAKE P| pE",
+          "confidence": "80",
+          "exact": false
+        }
+      ],
+      "csv": {
+        "filename": "VisionOps-读数表.csv",
+        "rows": 1,
+        "file": "equipment-04.webp",
+        "field": "手工核对值",
+        "value": "TEST-007"
+      }
+    },
+    {
+      "engine": "webkit",
+      "passed": true,
+      "version": "27.2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "total": 14,
+      "exactMatches": 12,
+      "empty": 0,
+      "failures": [
+        {
+          "file": "equipment-02.webp",
+          "field": "电压数值",
+          "region": {
+            "x": 0.716667,
+            "y": 0.463889,
+            "width": 0.151042,
+            "height": 0.068056
+          },
+          "expected": "110",
+          "prefilled": false,
+          "text": "EE,",
+          "confidence": "26",
+          "exact": false
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "英文名称次行",
+          "region": {
+            "x": 0.423958,
+            "y": 0.869444,
+            "width": 0.115625,
+            "height": 0.044444
+          },
+          "expected": "BRAKE PIPE",
+          "prefilled": false,
+          "text": "BRAKE P| pE",
+          "confidence": "69",
+          "exact": false
+        }
+      ],
+      "results": [
+        {
+          "file": "equipment-01.webp",
+          "field": "电机品牌",
+          "region": {
+            "x": 0.04375,
+            "y": 0.127907,
+            "width": 0.722917,
+            "height": 0.205426
+          },
+          "expected": "MALMBERGS",
+          "prefilled": true,
+          "text": "MALMBERGS",
+          "confidence": "91",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "机座型号",
+          "region": {
+            "x": 0.273958,
+            "y": 0.474806,
+            "width": 0.172917,
+            "height": 0.087209
+          },
+          "expected": "MS 711-2",
+          "prefilled": true,
+          "text": "MS 711-2",
+          "confidence": "93",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "功率（千瓦）",
+          "region": {
+            "x": 0.138542,
+            "y": 0.577519,
+            "width": 0.186458,
+            "height": 0.087209
+          },
+          "expected": "kW 0.37",
+          "prefilled": true,
+          "text": "kW 0.37",
+          "confidence": "90",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "防护等级",
+          "region": {
+            "x": 0.614583,
+            "y": 0.581395,
+            "width": 0.114583,
+            "height": 0.081395
+          },
+          "expected": "IP 55",
+          "prefilled": false,
+          "text": "IP 55",
+          "confidence": "78",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "转速",
+          "region": {
+            "x": 0.05,
+            "y": 0.682171,
+            "width": 0.246875,
+            "height": 0.081395
+          },
+          "expected": "RPM 2730",
+          "prefilled": false,
+          "text": "RPM 2730",
+          "confidence": "71",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "频率",
+          "region": {
+            "x": 0.370833,
+            "y": 0.682171,
+            "width": 0.172917,
+            "height": 0.081395
+          },
+          "expected": "Hz 50",
+          "prefilled": true,
+          "text": "Hz 50",
+          "confidence": "91",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "电压数值",
+          "region": {
+            "x": 0.136458,
+            "y": 0.782946,
+            "width": 0.160417,
+            "height": 0.083333
+          },
+          "expected": "230/400",
+          "prefilled": true,
+          "text": "230/400",
+          "confidence": "95",
+          "exact": true
+        },
+        {
+          "file": "equipment-01.webp",
+          "field": "出厂编号",
+          "region": {
+            "x": 0.695833,
+            "y": 0.786822,
+            "width": 0.217708,
+            "height": 0.083333
+          },
+          "expected": "1212073091",
+          "prefilled": true,
+          "text": "1212073091",
+          "confidence": "95",
+          "exact": true
+        },
+        {
+          "file": "equipment-02.webp",
+          "field": "机件品牌",
+          "region": {
+            "x": 0.190625,
+            "y": 0.397222,
+            "width": 0.735417,
+            "height": 0.076389
+          },
+          "expected": "ELECTROLUX",
+          "prefilled": true,
+          "text": "ELECTROLUX",
+          "confidence": "88",
+          "exact": true
+        },
+        {
+          "file": "equipment-02.webp",
+          "field": "机件型号",
+          "region": {
+            "x": 0.398958,
+            "y": 0.472222,
+            "width": 0.219792,
+            "height": 0.069444
+          },
+          "expected": "KER 4",
+          "prefilled": true,
+          "text": "KER 4",
+          "confidence": "88",
+          "exact": true
+        },
+        {
+          "file": "equipment-02.webp",
+          "field": "电压数值",
+          "region": {
+            "x": 0.716667,
+            "y": 0.463889,
+            "width": 0.151042,
+            "height": 0.068056
+          },
+          "expected": "110",
+          "prefilled": false,
+          "text": "EE,",
+          "confidence": "26",
+          "exact": false
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "表盘上方刻度",
+          "region": {
+            "x": 0.421875,
+            "y": 0.205556,
+            "width": 0.038542,
+            "height": 0.038889
+          },
+          "expected": "400",
+          "prefilled": true,
+          "text": "400",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "英文名称首行",
+          "region": {
+            "x": 0.395833,
+            "y": 0.819444,
+            "width": 0.175,
+            "height": 0.05
+          },
+          "expected": "PRESSURE GAUGE OF",
+          "prefilled": true,
+          "text": "PRESSURE GAUGE oF",
+          "confidence": "88",
+          "exact": true
+        },
+        {
+          "file": "equipment-04.webp",
+          "field": "英文名称次行",
+          "region": {
+            "x": 0.423958,
+            "y": 0.869444,
+            "width": 0.115625,
+            "height": 0.044444
+          },
+          "expected": "BRAKE PIPE",
+          "prefilled": false,
+          "text": "BRAKE P| pE",
+          "confidence": "69",
+          "exact": false
+        }
+      ],
+      "csv": {
+        "filename": "VisionOps-读数表.csv",
+        "rows": 1,
+        "file": "equipment-04.webp",
+        "field": "手工核对值",
+        "value": "TEST-007"
+      }
+    }
+  ]
+}

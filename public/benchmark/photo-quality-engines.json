@@ -1,0 +1,229 @@
+{
+  "scope": "离线工作台导入 8 张开放照片，比较界面显示的指标与提示。无现场可用性标签，无法据此估计准确率。",
+  "sources": "public/demo/field-cases/sources.json",
+  "control": "4000 × 800 PNG，交替宽 16 px 的 #111 与 #eee 竖条纹。测量顶部全宽 1% 和 10% 高度。",
+  "differentHints": [
+    "equipment-02.webp"
+  ],
+  "runs": [
+    {
+      "engine": "chromium",
+      "version": "151.0.7922.34",
+      "photos": {
+        "equipment-01.webp": {
+          "meanLuma": 111.7,
+          "darkPercent": 21.6,
+          "blurScore": 4347.8,
+          "hint": "未触发质检提示"
+        },
+        "equipment-02.webp": {
+          "meanLuma": 22,
+          "darkPercent": 99.8,
+          "blurScore": 61.8,
+          "hint": "偏暗、疑似模糊"
+        },
+        "equipment-03.webp": {
+          "meanLuma": 134.5,
+          "darkPercent": 19.7,
+          "blurScore": 45.5,
+          "hint": "疑似模糊"
+        },
+        "equipment-04.webp": {
+          "meanLuma": 156.3,
+          "darkPercent": 1.7,
+          "blurScore": 957.5,
+          "hint": "未触发质检提示"
+        },
+        "infrastructure-01.webp": {
+          "meanLuma": 141.2,
+          "darkPercent": 0.9,
+          "blurScore": 1821,
+          "hint": "未触发质检提示"
+        },
+        "infrastructure-02.webp": {
+          "meanLuma": 20.7,
+          "darkPercent": 98.3,
+          "blurScore": 302.7,
+          "hint": "偏暗"
+        },
+        "infrastructure-03.webp": {
+          "meanLuma": 110.2,
+          "darkPercent": 8.6,
+          "blurScore": 11.6,
+          "hint": "疑似模糊"
+        },
+        "infrastructure-04.webp": {
+          "meanLuma": 152.5,
+          "darkPercent": 0.1,
+          "blurScore": 2139.3,
+          "hint": "未触发质检提示"
+        }
+      },
+      "stripes": {
+        "regions": [
+          {
+            "heightPercent": 1,
+            "meanLuma": 127.5,
+            "darkPercent": 32,
+            "blurScore": null,
+            "hint": "清晰度样本不足"
+          },
+          {
+            "heightPercent": 10,
+            "meanLuma": 127.5,
+            "darkPercent": 25.8,
+            "blurScore": 93758.3,
+            "hint": "未触发质检提示"
+          }
+        ],
+        "passed": true
+      }
+    },
+    {
+      "engine": "firefox",
+      "version": "159.0",
+      "photos": {
+        "equipment-01.webp": {
+          "meanLuma": 111.8,
+          "darkPercent": 26.3,
+          "blurScore": 9444.6,
+          "hint": "未触发质检提示"
+        },
+        "equipment-02.webp": {
+          "meanLuma": 22,
+          "darkPercent": 99.5,
+          "blurScore": 156.6,
+          "hint": "偏暗"
+        },
+        "equipment-03.webp": {
+          "meanLuma": 134.7,
+          "darkPercent": 19.7,
+          "blurScore": 63.2,
+          "hint": "疑似模糊"
+        },
+        "equipment-04.webp": {
+          "meanLuma": 156.3,
+          "darkPercent": 2.5,
+          "blurScore": 3537.7,
+          "hint": "未触发质检提示"
+        },
+        "infrastructure-01.webp": {
+          "meanLuma": 141.2,
+          "darkPercent": 1.3,
+          "blurScore": 6450.6,
+          "hint": "未触发质检提示"
+        },
+        "infrastructure-02.webp": {
+          "meanLuma": 20.8,
+          "darkPercent": 95.3,
+          "blurScore": 1359.1,
+          "hint": "偏暗"
+        },
+        "infrastructure-03.webp": {
+          "meanLuma": 110.5,
+          "darkPercent": 8.4,
+          "blurScore": 16.8,
+          "hint": "疑似模糊"
+        },
+        "infrastructure-04.webp": {
+          "meanLuma": 152.3,
+          "darkPercent": 0.2,
+          "blurScore": 10992.5,
+          "hint": "未触发质检提示"
+        }
+      },
+      "stripes": {
+        "regions": [
+          {
+            "heightPercent": 1,
+            "meanLuma": 127.5,
+            "darkPercent": 48,
+            "blurScore": null,
+            "hint": "清晰度样本不足"
+          },
+          {
+            "heightPercent": 10,
+            "meanLuma": 127.5,
+            "darkPercent": 48,
+            "blurScore": 184442.9,
+            "hint": "未触发质检提示"
+          }
+        ],
+        "passed": true
+      }
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "photos": {
+        "equipment-01.webp": {
+          "meanLuma": 112.3,
+          "darkPercent": 26.6,
+          "blurScore": 10653.7,
+          "hint": "未触发质检提示"
+        },
+        "equipment-02.webp": {
+          "meanLuma": 22.2,
+          "darkPercent": 99.3,
+          "blurScore": 178.7,
+          "hint": "偏暗"
+        },
+        "equipment-03.webp": {
+          "meanLuma": 135,
+          "darkPercent": 19.6,
+          "blurScore": 65.3,
+          "hint": "疑似模糊"
+        },
+        "equipment-04.webp": {
+          "meanLuma": 156.7,
+          "darkPercent": 2.6,
+          "blurScore": 4205.9,
+          "hint": "未触发质检提示"
+        },
+        "infrastructure-01.webp": {
+          "meanLuma": 141.7,
+          "darkPercent": 1.5,
+          "blurScore": 7827.6,
+          "hint": "未触发质检提示"
+        },
+        "infrastructure-02.webp": {
+          "meanLuma": 21.3,
+          "darkPercent": 93.6,
+          "blurScore": 1701.6,
+          "hint": "偏暗"
+        },
+        "infrastructure-03.webp": {
+          "meanLuma": 110.8,
+          "darkPercent": 8.2,
+          "blurScore": 17.5,
+          "hint": "疑似模糊"
+        },
+        "infrastructure-04.webp": {
+          "meanLuma": 152.8,
+          "darkPercent": 0.3,
+          "blurScore": 14953.4,
+          "hint": "未触发质检提示"
+        }
+      },
+      "stripes": {
+        "regions": [
+          {
+            "heightPercent": 1,
+            "meanLuma": 127.5,
+            "darkPercent": 47.7,
+            "blurScore": null,
+            "hint": "清晰度样本不足"
+          },
+          {
+            "heightPercent": 10,
+            "meanLuma": 127.5,
+            "darkPercent": 47.7,
+            "blurScore": 188872.4,
+            "hint": "未触发质检提示"
+          }
+        ],
+        "passed": true
+      }
+    }
+  ]
+}

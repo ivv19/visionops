@@ -1,0 +1,200 @@
+{
+  "scope": "离线浏览器工程验收，使用开放图库照片和虚构的交接标识。WebKit 使用触屏视口。仅验证文件与流程，未测量现场收益。",
+  "html": "VisionOps.html",
+  "sha256": "57e8121c0c2b63f75acaa748d3734bc7930c017b58c11fdad09de275dd0c8b40",
+  "sources": "public/demo/field-cases/sources.json",
+  "photos": [
+    "equipment-01.webp",
+    "equipment-02.webp",
+    "equipment-03.webp",
+    "equipment-04.webp"
+  ],
+  "runs": [
+    {
+      "engine": "chromium",
+      "passed": true,
+      "version": "151.0.7922.34",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "csv": [
+        {
+          "filename": "VisionOps-部分补拍清单.csv",
+          "rows": 1,
+          "progress": "部分清单 · 已复核 2/4 · 2 张待复核"
+        },
+        {
+          "filename": "VisionOps-补拍清单.csv",
+          "rows": 2,
+          "progress": "已复核 4/4"
+        },
+        {
+          "filename": "VisionOps-复核记录.csv",
+          "rows": 4,
+          "progress": "已复核 4/4"
+        }
+      ],
+      "enhanced": {
+        "filename": "equipment-02-增强.png",
+        "bytes": 448906,
+        "width": 960,
+        "height": 720,
+        "brightness": 62.32230902774052,
+        "dark": 691134,
+        "amber": 0
+      },
+      "cards": {
+        "textOnly": {
+          "filename": "VisionOps-补拍单-02.png",
+          "bytes": 96375,
+          "width": 960,
+          "height": 761,
+          "brightness": 236.3702570619395,
+          "dark": 49732,
+          "amber": 0
+        },
+        "withImage": {
+          "filename": "VisionOps-补拍单-02.png",
+          "bytes": 316051,
+          "width": 960,
+          "height": 1439,
+          "brightness": 153.69988007587085,
+          "dark": 591218,
+          "amber": 8590
+        }
+      },
+      "sameNames": {
+        "name": "IMG_001.webp",
+        "count": 2,
+        "retake": "2",
+        "identifier": "西区 1 号泵",
+        "enhanced": "IMG_001-02-增强.png"
+      }
+    },
+    {
+      "engine": "firefox",
+      "passed": true,
+      "version": "159.0",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "csv": [
+        {
+          "filename": "VisionOps-部分补拍清单.csv",
+          "rows": 1,
+          "progress": "部分清单 · 已复核 2/4 · 2 张待复核"
+        },
+        {
+          "filename": "VisionOps-补拍清单.csv",
+          "rows": 2,
+          "progress": "已复核 4/4"
+        },
+        {
+          "filename": "VisionOps-复核记录.csv",
+          "rows": 4,
+          "progress": "已复核 4/4"
+        }
+      ],
+      "enhanced": {
+        "filename": "equipment-02-增强.png",
+        "bytes": 377598,
+        "width": 960,
+        "height": 720,
+        "brightness": 62.32230902774052,
+        "dark": 691134,
+        "amber": 0
+      },
+      "cards": {
+        "textOnly": {
+          "filename": "VisionOps-补拍单-02.png",
+          "bytes": 45410,
+          "width": 960,
+          "height": 761,
+          "brightness": 236.1234226700635,
+          "dark": 52293,
+          "amber": 0
+        },
+        "withImage": {
+          "filename": "VisionOps-补拍单-02.png",
+          "bytes": 255661,
+          "width": 960,
+          "height": 1439,
+          "brightness": 153.56971421031804,
+          "dark": 593993,
+          "amber": 8590
+        }
+      },
+      "sameNames": {
+        "name": "IMG_001.webp",
+        "count": 2,
+        "retake": "2",
+        "identifier": "西区 1 号泵",
+        "enhanced": "IMG_001-02-增强.png"
+      }
+    },
+    {
+      "engine": "webkit",
+      "passed": true,
+      "version": "27.2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "csv": [
+        {
+          "filename": "VisionOps-部分补拍清单.csv",
+          "rows": 1,
+          "progress": "部分清单 · 已复核 2/4 · 2 张待复核"
+        },
+        {
+          "filename": "VisionOps-补拍清单.csv",
+          "rows": 2,
+          "progress": "已复核 4/4"
+        },
+        {
+          "filename": "VisionOps-复核记录.csv",
+          "rows": 4,
+          "progress": "已复核 4/4"
+        }
+      ],
+      "enhanced": {
+        "filename": "equipment-02-增强.png",
+        "bytes": 309965,
+        "width": 960,
+        "height": 720,
+        "brightness": 62.32230902774052,
+        "dark": 691134,
+        "amber": 0
+      },
+      "cards": {
+        "textOnly": {
+          "filename": "VisionOps-补拍单-02.png",
+          "bytes": 41365,
+          "width": 960,
+          "height": 761,
+          "brightness": 236.2566273349753,
+          "dark": 51679,
+          "amber": 0
+        },
+        "withImage": {
+          "filename": "VisionOps-补拍单-02.png",
+          "bytes": 191203,
+          "width": 960,
+          "height": 1439,
+          "brightness": 153.83481101754097,
+          "dark": 593351,
+          "amber": 8590
+        }
+      },
+      "sameNames": {
+        "name": "IMG_001.webp",
+        "count": 2,
+        "retake": "2",
+        "identifier": "西区 1 号泵",
+        "enhanced": "IMG_001-02-增强.png"
+      }
+    }
+  ]
+}

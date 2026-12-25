@@ -1,0 +1,58 @@
+{
+  "scope": "离线触屏模拟，验证清单导入、缺件与补拍交接、追加照片和整批复核导出。验收要求与复核结论仅用于测试。",
+  "html": "VisionOps.html",
+  "sha256": "57e8121c0c2b63f75acaa748d3734bc7930c017b58c11fdad09de275dd0c8b40",
+  "sources": "public/demo/field-cases/sources.json",
+  "photos": [
+    "equipment-01.webp",
+    "equipment-02.webp",
+    "equipment-03.webp"
+  ],
+  "runs": [
+    {
+      "engine": "chromium",
+      "passed": true,
+      "version": "151.0.7922.34",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "partialProgress": "部分清单 · 已复核 2/2 · 缺件 1",
+      "missing": "equipment-03.webp",
+      "reviewed": 3
+    },
+    {
+      "engine": "firefox",
+      "passed": true,
+      "version": "159.0",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "partialProgress": "部分清单 · 已复核 2/2 · 缺件 1",
+      "missing": "equipment-03.webp",
+      "reviewed": 3
+    },
+    {
+      "engine": "webkit",
+      "passed": true,
+      "version": "27.2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "partialProgress": "部分清单 · 已复核 2/2 · 缺件 1",
+      "missing": "equipment-03.webp",
+      "reviewed": 3
+    }
+  ]
+}

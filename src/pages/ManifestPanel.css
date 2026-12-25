@@ -1,0 +1,158 @@
+.vm-status,
+.vm-summary,
+.vm-tools,
+.vm-footer,
+.vm-detail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.vm-status {
+  border-block: 1px solid var(--vo-line);
+  margin-bottom: 16px;
+  padding: 10px 0;
+  font-size: 0.9375rem;
+}
+.vm-summary {
+  margin-right: auto;
+  color: var(--vo-mint);
+}
+.vm-summary strong {
+  color: var(--vo-ink);
+}
+.vm-detail {
+  min-height: 44px;
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--vo-mint);
+  min-width: 0;
+  flex-wrap: nowrap;
+}
+.vm-detail bdi {
+  color: var(--vo-muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  max-width: 18rem;
+}
+.vm-detail span {
+  flex: none;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.vm-dialog .vb-button,
+.vm-status .vb-button {
+  min-height: 44px;
+}
+.vm-dialog p,
+.vm-example,
+.vm-row {
+  font-size: 0.9375rem;
+}
+.vm-dialog small,
+.vm-caption,
+.vm-row p {
+  color: var(--vo-muted);
+}
+.vm-dialog small {
+  font-size: 0.875rem;
+  display: block;
+  margin-top: 4px;
+}
+.vm-dialog .vm-caption {
+  margin: 10px 0 18px;
+  font-size: 0.875rem;
+  text-wrap: balance;
+}
+.vm-count {
+  font-weight: 600;
+  padding-bottom: 10px;
+}
+.vm-scroll {
+  max-height: 45dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.vm-scroll:focus-visible {
+  outline: 2px solid var(--vo-mint);
+}
+.vm-row,
+.vm-example {
+  border-top: 1px solid var(--vo-line);
+  padding: 14px 0;
+  line-height: 1.65;
+}
+.vm-example {
+  padding-bottom: 0;
+}
+.vm-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 16px;
+}
+.vm-row,
+.vb-task p,
+.vb-message {
+  overflow-wrap: anywhere;
+}
+.vm-row small,
+.vm-row p,
+.vb-task p {
+  white-space: pre-line;
+}
+.vm-footer {
+  border-top: 1px solid var(--vo-line);
+  padding-top: 14px;
+}
+.vm-footer .vb-primary {
+  margin-left: auto;
+}
+.vm-dialog [role='alert'] {
+  margin: 12px 0;
+}
+@media (min-width: 681px) and (max-width: 880px) {
+  .vb-main .vb-intro .vb-button {
+    padding-inline: 10px;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 680px) {
+  .vb-main .vb-intro .vb-button {
+    padding-inline: 4px;
+    gap: 5px;
+  }
+  .vm-status {
+    gap: 6px 10px;
+  }
+  .vm-summary {
+    width: 100%;
+  }
+  .vm-detail {
+    flex: 1;
+    gap: 6px;
+  }
+  .vm-detail bdi {
+    max-width: none;
+  }
+  .vm-status .vb-button {
+    font-size: 0.875rem;
+    padding: 6px 9px;
+  }
+}
+@media (max-width: 375px) {
+  .vb-main .vb-intro .vb-button svg {
+    display: none;
+  }
+  .vm-summary {
+    gap: 4px 7px;
+  }
+  .vm-tools {
+    gap: 6px;
+  }
+  .vm-tools .vb-button {
+    padding-inline: 8px;
+  }
+}

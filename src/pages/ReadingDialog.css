@@ -1,0 +1,126 @@
+.vr-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  border-top: 1px solid var(--vo-line);
+  padding: 4px 16px;
+}
+.vr-list button,
+.vr-dialog h2,
+.vr-file,
+.vo-ocr-result,
+.vr-dialog footer,
+.vo-ocr-result > div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.vr-list button {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  border: none;
+  color: var(--vo-mint);
+  overflow-wrap: anywhere;
+}
+.vr-list button span,
+.vr-file,
+.vo-ocr-result span,
+.vr-busy {
+  color: var(--vo-muted);
+  font-size: 0.9rem;
+}
+.vr-list svg,
+.vr-file span,
+.vo-ocr-result span {
+  flex: none;
+}
+.vr-list button:hover bdi {
+  text-decoration: underline;
+}
+.vr-dialog .vr-file,
+.vo-ocr-result {
+  justify-content: space-between;
+  overflow-wrap: anywhere;
+}
+.vr-crop {
+  background: var(--vo-canvas);
+  min-height: 112px;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  margin: 10px 0;
+}
+.vr-dialog .vr-crop img {
+  display: block;
+  width: 100%;
+  height: clamp(98px, 17dvh, 164px);
+  object-fit: contain;
+  border-radius: 0;
+}
+.vo-ocr-result {
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.vo-ocr-result bdi {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+.vr-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 14px;
+  padding-top: 16px;
+  border-top: 1px solid var(--vo-line);
+}
+.vr-fields label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.92rem;
+}
+.vr-fields input {
+  width: 100%;
+  height: 46px;
+  background: var(--vo-canvas);
+  color: var(--vo-ink);
+  border: 1px solid #45645e;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 1rem;
+}
+.vr-dialog footer {
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+.vr-dialog footer .vb-primary {
+  margin-left: auto;
+}
+.vr-dialog footer button {
+  min-height: 44px;
+}
+.vr-dialog .vr-note {
+  display: block;
+  border-top: 1px solid var(--vo-line);
+  padding-top: 14px;
+}
+.vr-note textarea {
+  font-size: 1rem;
+}
+.vr-dialog footer .vb-button:not(.vb-primary) {
+  color: var(--vo-amber);
+}
+.vr-dialog [role='alert'] {
+  margin-top: 12px;
+}
+@media (max-width: 540px) {
+  .vr-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vr-dialog footer button {
+    padding-inline: 8px;
+    gap: 4px;
+    flex: 1 0 auto;
+  }
+}

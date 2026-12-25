@@ -1,0 +1,191 @@
+[
+  {
+    "file": "plate-01.jpg",
+    "title": "Tesla V3 Supercharger Nameplate.jpg",
+    "credit": "JohnnyOneSpeed",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_V3_Supercharger_Nameplate.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Tesla_V3_Supercharger_Nameplate.jpg",
+    "changes": "仅重命名，保留原始 JPEG 文件，未编辑图像。",
+    "sha256": "97583808ceb1dce25bcf002e96ae45e87796c90c568dba8e507a0379f14338ba",
+    "lines": [
+      {
+        "field": "通风要求",
+        "expected": "VENTILATION NOT REQUIRED",
+        "region": {
+          "x": 0.2760417,
+          "y": 0.1270567,
+          "width": 0.4125,
+          "height": 0.0301645
+        }
+      },
+      {
+        "field": "制造年月",
+        "expected": "JULY 2020",
+        "region": {
+          "x": 0.5541667,
+          "y": 0.214808,
+          "width": 0.0770833,
+          "height": 0.0127971
+        }
+      },
+      {
+        "field": "输出功率",
+        "expected": "250 kW",
+        "region": {
+          "x": 0.7302083,
+          "y": 0.3171846,
+          "width": 0.0822917,
+          "height": 0.0127971
+        }
+      },
+      {
+        "field": "输入频率",
+        "expected": "50/60 Hz",
+        "region": {
+          "x": 0.4072917,
+          "y": 0.3656307,
+          "width": 0.08125,
+          "height": 0.0137112
+        }
+      },
+      {
+        "field": "产地",
+        "expected": "Made in the USA",
+        "region": {
+          "x": 0.234375,
+          "y": 0.9122486,
+          "width": 0.1270833,
+          "height": 0.0201097
+        }
+      }
+    ]
+  },
+  {
+    "file": "plate-02.jpg",
+    "title": "Darunta Generator Data Plate -2 Turbine.JPG",
+    "credit": "Ericwmoore2000",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darunta_Generator_Data_Plate_-2_Turbine.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Darunta_Generator_Data_Plate_-2_Turbine.JPG",
+    "changes": "仅重命名，保留原始 JPEG 文件，未编辑图像。",
+    "sha256": "2fc68c58d236d9262e8f98d1f6719a82f96425f826a94e06d104cfdf4607c62f",
+    "lines": [
+      {
+        "field": "额定容量数值",
+        "expected": "4800",
+        "region": {
+          "x": 0.4625,
+          "y": 0.3972222,
+          "width": 0.084375,
+          "height": 0.0527778
+        }
+      },
+      {
+        "field": "额定电压数值",
+        "expected": "6300",
+        "region": {
+          "x": 0.6239583,
+          "y": 0.3958333,
+          "width": 0.0854167,
+          "height": 0.05
+        }
+      },
+      {
+        "field": "额定电流数值",
+        "expected": "440",
+        "region": {
+          "x": 0.7697917,
+          "y": 0.3875,
+          "width": 0.0645833,
+          "height": 0.0555556
+        }
+      },
+      {
+        "field": "低温工况容量数值",
+        "expected": "5300",
+        "region": {
+          "x": 0.4520833,
+          "y": 0.6,
+          "width": 0.0864583,
+          "height": 0.05
+        }
+      },
+      {
+        "field": "标准编号",
+        "expected": "5616-50",
+        "region": {
+          "x": 0.5,
+          "y": 0.6888889,
+          "width": 0.134375,
+          "height": 0.0555556
+        }
+      }
+    ]
+  },
+  {
+    "file": "plate-03.jpg",
+    "title": "Specification Plate - GE Electric Generator - Birla Industrial & Technological Museum - Kolkata 2014-01-23 7098.JPG",
+    "credit": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Specification_Plate_-_GE_Electric_Generator_-_Birla_Industrial_%26_Technological_Museum_-_Kolkata_2014-01-23_7098.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Specification_Plate_-_GE_Electric_Generator_-_Birla_Industrial_%26_Technological_Museum_-_Kolkata_2014-01-23_7098.JPG",
+    "changes": "仅重命名，保留原始 JPEG 文件，未编辑图像。",
+    "sha256": "2a74f4cb2c21fa9240c41d35a76d4784dc7cc8a62a6d84bee54270a2e4129bca",
+    "lines": [
+      {
+        "field": "厂名首个实词",
+        "expected": "GENERAL",
+        "region": {
+          "x": 0.25625,
+          "y": 0.2270948,
+          "width": 0.1333333,
+          "height": 0.0759593
+        }
+      },
+      {
+        "field": "厂名第二个实词",
+        "expected": "ELECTRIC",
+        "region": {
+          "x": 0.390625,
+          "y": 0.2482381,
+          "width": 0.1473958,
+          "height": 0.0845732
+        }
+      },
+      {
+        "field": "印度第二个城市名",
+        "expected": "MADRAS",
+        "region": {
+          "x": 0.3958333,
+          "y": 0.3163665,
+          "width": 0.1432292,
+          "height": 0.0814409
+        }
+      },
+      {
+        "field": "印度第三个城市名",
+        "expected": "BOMBAY",
+        "region": {
+          "x": 0.5739583,
+          "y": 0.3429914,
+          "width": 0.1473958,
+          "height": 0.0877056
+        }
+      },
+      {
+        "field": "电流单位",
+        "expected": "AMPS",
+        "region": {
+          "x": 0.2927083,
+          "y": 0.5622553,
+          "width": 0.0869792,
+          "height": 0.0595145
+        }
+      }
+    ]
+  }
+]

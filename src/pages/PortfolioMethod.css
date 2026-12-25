@@ -1,0 +1,432 @@
+.portfolio-method {
+  --method-background: var(--vo-bg);
+  --method-surface: var(--vo-panel);
+  --method-text: var(--vo-ink);
+  --method-muted: var(--vo-muted);
+  --method-accent: var(--vo-mint);
+  --method-line: var(--vo-line);
+  box-sizing: border-box;
+  width: min(100%, 76rem);
+  margin-inline: auto;
+  padding: clamp(2rem, 5vw, 4.5rem) clamp(1rem, 4vw, 2.5rem) 3rem;
+  color: var(--method-text);
+  background: var(--method-background);
+  font:
+    400 1rem / 1.65 Geist,
+    'Noto Sans SC',
+    'Microsoft YaHei',
+    system-ui,
+    sans-serif;
+}
+
+.portfolio-method *,
+.portfolio-method *::before,
+.portfolio-method *::after {
+  box-sizing: border-box;
+}
+
+:where(.portfolio-method) :is(h1, h2, h3, p, ol, ul, dl, dd, pre) {
+  margin: 0;
+}
+
+.portfolio-method h1,
+.portfolio-method h2,
+.portfolio-method h3 {
+  color: var(--method-text);
+  line-height: 1.3;
+  font-weight: 650;
+}
+
+.portfolio-method h1 {
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  letter-spacing: -0.04em;
+}
+
+.portfolio-method h2 {
+  font-size: clamp(1.3rem, 3vw, 1.75rem);
+  letter-spacing: -0.025em;
+}
+
+.portfolio-method h3 {
+  font-size: 1.05rem;
+}
+
+.portfolio-method a {
+  color: var(--method-accent);
+  text-underline-offset: 0.22em;
+}
+
+.portfolio-method a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.portfolio-method :focus-visible {
+  outline: 2px solid var(--method-accent);
+  outline-offset: 3px;
+}
+
+.method-intro {
+  padding-bottom: clamp(1.9rem, 5vw, 3.25rem);
+}
+
+.method-intro p {
+  color: var(--method-muted);
+  margin-top: 0.75rem;
+  max-width: 43rem;
+}
+
+.method-section {
+  padding-block: clamp(1.6rem, 4vw, 2.65rem);
+  border-top: 1px solid var(--method-line);
+}
+
+.method-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+.method-flow {
+  padding: 0;
+  margin-top: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  list-style: none;
+  border-block: 1px solid var(--method-line);
+}
+
+.method-flow li {
+  padding: 0.95rem 0.8rem 0.95rem 1rem;
+  border-left: 1px solid var(--method-line);
+}
+
+.method-flow li:first-child {
+  border-left: 0;
+}
+
+.method-flow strong,
+.method-flow span {
+  display: block;
+}
+.method-flow strong {
+  color: var(--method-accent);
+  font-size: 0.9375rem;
+}
+.method-flow span {
+  color: var(--method-muted);
+  font-size: 0.875rem;
+  margin-top: 0.15rem;
+}
+
+.method-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem 1.5rem;
+  margin-top: 1.25rem;
+}
+
+.method-metrics dt,
+.method-decisions dt {
+  font-size: 0.9375rem;
+  font-weight: 650;
+}
+.method-metrics dd,
+.method-decisions dd {
+  margin-top: 0.25rem;
+  color: var(--method-muted);
+}
+
+.method-aside {
+  padding-left: 0.85rem;
+  border-left: 2px solid var(--method-line);
+  color: var(--method-muted);
+  margin-top: 1.2rem;
+  max-width: 52rem;
+}
+
+.method-subtext {
+  color: var(--method-muted);
+  margin-top: 0.7rem;
+  max-width: 59rem;
+}
+
+.method-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  min-height: 2.4rem;
+  font-size: 0.9375rem;
+}
+
+.method-chart {
+  margin: 1.2rem 0;
+  padding: 1rem;
+  border: 1px solid var(--method-line);
+  border-radius: 8px;
+}
+.method-chart figcaption {
+  font-weight: 650;
+}
+.method-chart-bars {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0;
+}
+.method-chart-bars li {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr) 2.3rem;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.875rem;
+  list-style: none;
+}
+.method-chart-bars strong {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.method-chart-track {
+  display: block;
+  height: 0.47rem;
+  background: var(--method-line);
+  border-radius: 4px;
+}
+.method-chart-track i {
+  display: block;
+  height: 100%;
+  background: var(--method-accent);
+  border-radius: inherit;
+}
+.method-source-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+}
+
+.method-table-scroll {
+  overflow-x: auto;
+  scrollbar-color: var(--method-line) var(--method-background);
+  margin-top: 1.1rem;
+  border-block: 1px solid var(--method-line);
+}
+
+.method-table {
+  border-collapse: collapse;
+  min-width: 41rem;
+  width: 100%;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.method-table th,
+.method-table td {
+  padding: 0.48rem 0.75rem;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--method-line);
+}
+
+.method-table thead th {
+  color: var(--method-muted);
+  font-weight: 600;
+}
+.method-table tbody th {
+  font-weight: 600;
+}
+.method-table :is(th, td):first-child {
+  text-align: left;
+}
+.method-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.method-table tbody tr:nth-child(odd) {
+  background: var(--method-surface);
+}
+
+.method-cases {
+  margin-top: 1.5rem;
+}
+
+.method-public-sources {
+  margin-top: 12px;
+  padding-inline-start: 20px;
+  color: var(--method-muted);
+}
+.method-public-sources li {
+  padding-block: 3px;
+  overflow-wrap: anywhere;
+}
+
+.method-case-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-block: 0.65rem 0.85rem;
+}
+
+.method-case-picker button,
+.method-load-error button {
+  min-height: 2.65rem;
+  border: 1px solid var(--method-line);
+  border-radius: 0.45rem;
+  background: transparent;
+  color: var(--method-text);
+  font: inherit;
+  font-size: 0.875rem;
+  padding: 0.34rem 0.7rem;
+  cursor: pointer;
+}
+
+.method-case-picker button[aria-pressed='true'] {
+  border-color: var(--method-accent);
+  background: var(--method-surface);
+  color: var(--method-accent);
+}
+
+.method-case-picker button:hover,
+.method-load-error button:hover {
+  border-color: var(--method-muted);
+}
+.method-case-result {
+  border-left: 2px solid var(--method-line);
+  padding-left: 1rem;
+}
+.method-case-result p {
+  color: var(--method-muted);
+}
+
+.method-case-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.45rem;
+  margin-top: 0.7rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.method-case-values dt {
+  color: var(--method-muted);
+  font-size: 0.875rem;
+}
+.method-case-values dd {
+  font-weight: 600;
+}
+
+.method-reproduce {
+  border-top: 1px solid var(--method-line);
+  padding-top: 0.85rem;
+  margin-top: 1.25rem;
+}
+
+.method-reproduce summary {
+  color: var(--method-accent);
+  cursor: pointer;
+}
+.method-reproduce summary svg {
+  vertical-align: -2px;
+  margin-left: 0.3rem;
+  margin-right: 0.4rem;
+}
+.method-reproduce p {
+  color: var(--method-muted);
+  margin-top: 0.55rem;
+}
+
+.method-reproduce pre {
+  margin-top: 0.65rem;
+  padding: 0.7rem 0.95rem;
+  background: var(--method-surface);
+  border-radius: 0.4rem;
+  max-width: 100%;
+  overflow-x: auto;
+  font-size: 0.875rem;
+}
+
+.method-load-error {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.85rem;
+  color: var(--method-muted);
+  margin-top: 0.75rem;
+}
+
+.method-proof {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem 1.4rem;
+  padding-block: 0.85rem 1rem;
+  border-block: 1px solid var(--method-line);
+  margin-top: 1.2rem;
+}
+
+.method-proof dt {
+  color: var(--method-muted);
+  font-size: 0.875rem;
+}
+
+.method-proof dd strong {
+  display: block;
+  color: var(--method-accent);
+  font-size: clamp(1.6rem, 4vw, 2.25rem);
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+
+.method-proof dd small {
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+.method-proof dd span {
+  color: var(--method-muted);
+  font-size: 0.875rem;
+}
+.method-decisions {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+.method-references ul {
+  margin-top: 0.65rem;
+  padding-left: 1.15rem;
+  color: var(--method-muted);
+}
+.method-references li + li {
+  margin-top: 0.25rem;
+}
+.method-references a {
+  margin-left: 0.35rem;
+}
+
+.method-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 43rem) {
+  .method-flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .method-flow li:nth-child(3) {
+    border-left: 0;
+  }
+  .method-flow li:nth-child(n + 3) {
+    border-top: 1px solid var(--method-line);
+  }
+  .method-metrics,
+  .method-proof {
+    grid-template-columns: 1fr;
+  }
+  .method-proof > div + div {
+    padding-top: 0.65rem;
+    border-top: 1px solid var(--method-line);
+  }
+}

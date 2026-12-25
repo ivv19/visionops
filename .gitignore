@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-pilot/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.log
+*.local
+.playwright/
+test-results/
+playwright-report/
+.openai/

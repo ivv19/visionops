@@ -1,0 +1,118 @@
+{
+  "scope": "离线触屏模拟，验证识别选区转为补拍任务、修改补拍要求和导出带框缩略图。补拍决定用于流程演练，不代表样片实际无法辨认。",
+  "html": "VisionOps.html",
+  "sha256": "57e8121c0c2b63f75acaa748d3734bc7930c017b58c11fdad09de275dd0c8b40",
+  "sources": "public/demo/field-cases/sources.json",
+  "photos": [
+    "equipment-01.webp",
+    "equipment-02.webp"
+  ],
+  "benchmark": "scripts/benchmark-ocr-lines.json",
+  "region": {
+    "x": 0.685417,
+    "y": 0.454167,
+    "width": 0.182292,
+    "height": 0.083333
+  },
+  "runs": [
+    {
+      "engine": "chromium",
+      "passed": true,
+      "version": "151.0.7922.34",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "field": "电压",
+      "candidate": "",
+      "confidence": 0,
+      "suggested": "正对铭牌补光对焦，拍清「电压」整行和单位。",
+      "readingExports": 0,
+      "csv": {
+        "filename": "VisionOps-补拍清单.csv",
+        "rows": 1,
+        "file": "equipment-02.webp",
+        "note": "正对铭牌拍清电压整行",
+        "range": "左 68.54%、上 45.42%、宽 18.23%、高 8.33%",
+        "progress": "已复核 2/2"
+      },
+      "png": {
+        "filename": "VisionOps-补拍单-02.png",
+        "bytes": 313796,
+        "width": 960,
+        "height": 1373,
+        "dark": 596159,
+        "amber": 2100
+      }
+    },
+    {
+      "engine": "firefox",
+      "passed": true,
+      "version": "159.0",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "field": "电压",
+      "candidate": "",
+      "confidence": 0,
+      "suggested": "正对铭牌补光对焦，拍清「电压」整行和单位。",
+      "readingExports": 0,
+      "csv": {
+        "filename": "VisionOps-补拍清单.csv",
+        "rows": 1,
+        "file": "equipment-02.webp",
+        "note": "正对铭牌拍清电压整行",
+        "range": "左 68.54%、上 45.42%、宽 18.23%、高 8.33%",
+        "progress": "已复核 2/2"
+      },
+      "png": {
+        "filename": "VisionOps-补拍单-02.png",
+        "bytes": 258060,
+        "width": 960,
+        "height": 1373,
+        "dark": 598630,
+        "amber": 2100
+      }
+    },
+    {
+      "engine": "webkit",
+      "passed": true,
+      "version": "27.2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "field": "电压",
+      "candidate": "",
+      "confidence": 0,
+      "suggested": "正对铭牌补光对焦，拍清「电压」整行和单位。",
+      "readingExports": 0,
+      "csv": {
+        "filename": "VisionOps-补拍清单.csv",
+        "rows": 1,
+        "file": "equipment-02.webp",
+        "note": "正对铭牌拍清电压整行",
+        "range": "左 68.54%、上 45.42%、宽 18.23%、高 8.33%",
+        "progress": "已复核 2/2"
+      },
+      "png": {
+        "filename": "VisionOps-补拍单-02.png",
+        "bytes": 192235,
+        "width": 960,
+        "height": 1373,
+        "dark": 597992,
+        "amber": 2100
+      }
+    }
+  ]
+}

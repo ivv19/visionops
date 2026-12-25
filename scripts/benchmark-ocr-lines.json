@@ -1,0 +1,156 @@
+[
+  {
+    "file": "equipment-01.webp",
+    "field": "电机品牌",
+    "region": {
+      "x": 0.04375,
+      "y": 0.127907,
+      "width": 0.722917,
+      "height": 0.205426
+    },
+    "expected": "MALMBERGS"
+  },
+  {
+    "file": "equipment-01.webp",
+    "field": "机座型号",
+    "region": {
+      "x": 0.273958,
+      "y": 0.474806,
+      "width": 0.172917,
+      "height": 0.087209
+    },
+    "expected": "MS 711-2"
+  },
+  {
+    "file": "equipment-01.webp",
+    "field": "功率（千瓦）",
+    "region": {
+      "x": 0.138542,
+      "y": 0.577519,
+      "width": 0.186458,
+      "height": 0.087209
+    },
+    "expected": "kW 0.37"
+  },
+  {
+    "file": "equipment-01.webp",
+    "field": "防护等级",
+    "region": {
+      "x": 0.614583,
+      "y": 0.581395,
+      "width": 0.114583,
+      "height": 0.081395
+    },
+    "expected": "IP 55"
+  },
+  {
+    "file": "equipment-01.webp",
+    "field": "转速",
+    "region": {
+      "x": 0.05,
+      "y": 0.682171,
+      "width": 0.246875,
+      "height": 0.081395
+    },
+    "expected": "RPM 2730"
+  },
+  {
+    "file": "equipment-01.webp",
+    "field": "频率",
+    "region": {
+      "x": 0.370833,
+      "y": 0.682171,
+      "width": 0.172917,
+      "height": 0.081395
+    },
+    "expected": "Hz 50"
+  },
+  {
+    "file": "equipment-01.webp",
+    "field": "电压数值",
+    "region": {
+      "x": 0.136458,
+      "y": 0.782946,
+      "width": 0.160417,
+      "height": 0.083333
+    },
+    "expected": "230/400"
+  },
+  {
+    "file": "equipment-01.webp",
+    "field": "出厂编号",
+    "region": {
+      "x": 0.695833,
+      "y": 0.786822,
+      "width": 0.217708,
+      "height": 0.083333
+    },
+    "expected": "1212073091"
+  },
+  {
+    "file": "equipment-02.webp",
+    "field": "机件品牌",
+    "region": {
+      "x": 0.190625,
+      "y": 0.397222,
+      "width": 0.735417,
+      "height": 0.076389
+    },
+    "expected": "ELECTROLUX"
+  },
+  {
+    "file": "equipment-02.webp",
+    "field": "机件型号",
+    "region": {
+      "x": 0.398958,
+      "y": 0.472222,
+      "width": 0.219792,
+      "height": 0.069444
+    },
+    "expected": "KER 4"
+  },
+  {
+    "file": "equipment-02.webp",
+    "field": "电压数值",
+    "region": {
+      "x": 0.685417,
+      "y": 0.454167,
+      "width": 0.182292,
+      "height": 0.083333
+    },
+    "expected": "110"
+  },
+  {
+    "file": "equipment-04.webp",
+    "field": "表盘上方刻度",
+    "region": {
+      "x": 0.421875,
+      "y": 0.205556,
+      "width": 0.038542,
+      "height": 0.038889
+    },
+    "expected": "400"
+  },
+  {
+    "file": "equipment-04.webp",
+    "field": "英文名称首行",
+    "region": {
+      "x": 0.395833,
+      "y": 0.819444,
+      "width": 0.175,
+      "height": 0.05
+    },
+    "expected": "PRESSURE GAUGE OF"
+  },
+  {
+    "file": "equipment-04.webp",
+    "field": "英文名称次行",
+    "region": {
+      "x": 0.423958,
+      "y": 0.869444,
+      "width": 0.115625,
+      "height": 0.044444
+    },
+    "expected": "BRAKE PIPE"
+  }
+]

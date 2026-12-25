@@ -1,0 +1,14 @@
+VisionOps offline OCR
+
+Tesseract.js-core 6.1.2 (LSTM JavaScript and WebAssembly)
+https://github.com/naptha/tesseract.js-core
+License: Apache License, Version 2.0
+
+English trained data, 4.0.0_best_int/eng.traineddata.gz
+https://github.com/naptha/tessdata
+License: Apache License, Version 2.0
+The model is supplied by @tesseract.js-data/eng 1.0.0. Its npm package
+declares MIT for the package wrapper. Only the unmodified trained data is
+included in VisionOps, with no package wrapper code.
+
+See the accompanying Apache License, Version 2.0 for both components.

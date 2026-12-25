@@ -1,0 +1,109 @@
+{
+  "scope": "离线触屏模拟，验证重复原图提示、退回重拍、二次验收及导出记录。两张替代照片来自开放图库，仅用于流程测试，不代表现场补拍或真实验收结论。",
+  "html": "VisionOps.html",
+  "sha256": "57e8121c0c2b63f75acaa748d3734bc7930c017b58c11fdad09de275dd0c8b40",
+  "sources": "public/demo/field-cases/sources.json",
+  "originals": [
+    "equipment-02.webp",
+    "equipment-03.webp"
+  ],
+  "substitutes": [
+    "equipment-01.webp",
+    "equipment-04.webp"
+  ],
+  "runs": [
+    {
+      "engine": "chromium",
+      "passed": true,
+      "version": "151.0.7922.34",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "duplicateRejected": true,
+      "csv": [
+        {
+          "filename": "VisionOps-待补拍清单.csv",
+          "rows": 2
+        },
+        {
+          "filename": "VisionOps-补拍验收记录.csv",
+          "rows": 3
+        },
+        {
+          "filename": "VisionOps-待补拍清单.csv",
+          "rows": 1
+        },
+        {
+          "filename": "VisionOps-复核记录.csv",
+          "rows": 2
+        }
+      ]
+    },
+    {
+      "engine": "firefox",
+      "passed": true,
+      "version": "159.0",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "duplicateRejected": true,
+      "csv": [
+        {
+          "filename": "VisionOps-待补拍清单.csv",
+          "rows": 2
+        },
+        {
+          "filename": "VisionOps-补拍验收记录.csv",
+          "rows": 3
+        },
+        {
+          "filename": "VisionOps-待补拍清单.csv",
+          "rows": 1
+        },
+        {
+          "filename": "VisionOps-复核记录.csv",
+          "rows": 2
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "passed": true,
+      "version": "27.2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "duplicateRejected": true,
+      "csv": [
+        {
+          "filename": "VisionOps-待补拍清单.csv",
+          "rows": 2
+        },
+        {
+          "filename": "VisionOps-补拍验收记录.csv",
+          "rows": 3
+        },
+        {
+          "filename": "VisionOps-待补拍清单.csv",
+          "rows": 1
+        },
+        {
+          "filename": "VisionOps-复核记录.csv",
+          "rows": 2
+        }
+      ]
+    }
+  ]
+}

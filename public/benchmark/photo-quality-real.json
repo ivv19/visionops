@@ -1,0 +1,1209 @@
+{
+  "schemaVersion": 1,
+  "command": "node scripts/benchmark-public-photos.mjs",
+  "method": {
+    "dataset": "Purposively sampled real photographs from NASA and Wikimedia Commons",
+    "sourceCount": 14,
+    "measurementCount": 84,
+    "browser": "HeadlessChrome/151.0.7922.34",
+    "inputMaxEdge": 256,
+    "baseline": {
+      "type": "mean-luma",
+      "cutoff": 65,
+      "operator": "<"
+    },
+    "product": {
+      "darkPixelBelowLuma": 48,
+      "darkPixelPercentAtLeast": 60,
+      "laplacianVarianceBelow": 85
+    },
+    "pipeline": "Actual inspectPhoto and getPhotoIssues. Source JPEGs enter the unchanged decoder and canvas resize. Controlled treatments use the same longest-edge target and high-quality canvas resize, then RGB code-value multiplication and a separable box blur with edge extension. Treated images are lossless PNGs re-read through inspectPhoto.",
+    "limitations": [
+      "A small convenience sample with no native usability or quality labels. The measured quantities describe alert behavior, not field accuracy.",
+      "RGB scaling changes gamma-encoded channels. Box blur and native night photos do not establish performance for camera motion, low-light sensor noise, cropped regions, or user-selected subjects.",
+      "The baseline is a simple fixed cutoff for comparison. Neither threshold was trained or calibrated against this set.",
+      "Photo bytes are fetched at reproduction time and sent only to the local browser. The public report contains source links, attribution, digests and scores."
+    ]
+  },
+  "sources": [
+    {
+      "id": "SSC-20030619-S03206",
+      "sha256": "849df424983e0fbcf9cb742349565829f7fa008dd5eb9c7fdce510ed8a08f402",
+      "title": "Shuttle engine during a test",
+      "scene": "industrial-close-up",
+      "credit": "NASA Stennis Space Center",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/SSC-20030619-S03206",
+      "imageUrl": "https://images-assets.nasa.gov/image/SSC-20030619-S03206/SSC-20030619-S03206~medium.jpg",
+      "width": 1280,
+      "height": 1024
+    },
+    {
+      "id": "KSC-99pp1404",
+      "sha256": "75996a330abbd8f4396738adab335cdc4f48fa80a3c599da92bccd98b66f19cb",
+      "title": "Discovery hydrogen line dent",
+      "scene": "industrial-close-up",
+      "credit": "NASA Kennedy Space Center",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/KSC-99pp1404",
+      "imageUrl": "https://images-assets.nasa.gov/image/KSC-99pp1404/KSC-99pp1404~medium.jpg",
+      "width": 1280,
+      "height": 864
+    },
+    {
+      "id": "KSC-99padig041",
+      "sha256": "9f2440da479968b41f133863ac66b0060df0466cfdfe9039a91cad0159459c65",
+      "title": "Endeavour engine assembly",
+      "scene": "industrial-close-up",
+      "credit": "NASA Kennedy Space Center",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/KSC-99padig041",
+      "imageUrl": "https://images-assets.nasa.gov/image/KSC-99padig041/KSC-99padig041~medium.jpg",
+      "width": 1000,
+      "height": 1280
+    },
+    {
+      "id": "00pp1966",
+      "sha256": "d2bbc85f8c8c5a1e3a03083fc44f336ceb4ad960ede704c12e59d79501b24118",
+      "title": "Laboratory rack installation",
+      "scene": "interior",
+      "credit": "NASA",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/00pp1966",
+      "imageUrl": "https://images-assets.nasa.gov/image/00pp1966/00pp1966~medium.jpg",
+      "width": 1280,
+      "height": 849
+    },
+    {
+      "id": "ARC-2008-ACD08-0105-030",
+      "sha256": "680b11344a26c8b04e884b4c23c73e4fc72561358906b1db81f24c09454d3cc8",
+      "title": "Moffett Airfield runway",
+      "scene": "aerial",
+      "credit": "NASA / Dominic Hart",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/ARC-2008-ACD08-0105-030",
+      "imageUrl": "https://images-assets.nasa.gov/image/ARC-2008-ACD08-0105-030/ARC-2008-ACD08-0105-030~medium.jpg",
+      "width": 1280,
+      "height": 850
+    },
+    {
+      "id": "KSC-20210113-PH-JBS01_0320",
+      "sha256": "7677537e5f7e38ec805ff7f02773e1c9d5d0336934cb41b0374c06f908bb57f3",
+      "title": "Launch and Landing Facility",
+      "scene": "aerial",
+      "credit": "NASA / Ben Smegelsky",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/KSC-20210113-PH-JBS01_0320",
+      "imageUrl": "https://images-assets.nasa.gov/image/KSC-20210113-PH-JBS01_0320/KSC-20210113-PH-JBS01_0320~medium.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": "2010-3134",
+      "sha256": "abdfc4619c6d1065b202cb8843299cc22806e2174258d4f517751239b98f42b0",
+      "title": "Operations and Checkout Building",
+      "scene": "interior",
+      "credit": "NASA / Jim Grossmann",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/2010-3134",
+      "imageUrl": "https://images-assets.nasa.gov/image/2010-3134/2010-3134~medium.jpg",
+      "width": 1280,
+      "height": 856
+    },
+    {
+      "id": "KSC-04pd1296",
+      "sha256": "6e7039b916bc9638993600d8da8cc813724a666ecc9bda7932c6d87975f55bb9",
+      "title": "Vehicle Assembly Building doors",
+      "scene": "industrial-wide",
+      "credit": "NASA Kennedy Space Center",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/KSC-04pd1296",
+      "imageUrl": "https://images-assets.nasa.gov/image/KSC-04pd1296/KSC-04pd1296~medium.jpg",
+      "width": 1280,
+      "height": 851
+    },
+    {
+      "id": "iss040e091231",
+      "sha256": "9764e6143ef54cb8b4b31219492074c33e68d05e2ae534c6798018fb5c013f0a",
+      "title": "California city lights",
+      "scene": "night",
+      "credit": "NASA / Reid Wiseman",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/iss040e091231",
+      "imageUrl": "https://images-assets.nasa.gov/image/iss040e091231/iss040e091231~medium.jpg",
+      "width": 1280,
+      "height": 851
+    },
+    {
+      "id": "S89-41095",
+      "sha256": "5988bedc7b0bfa00d196f55051e32b4c3e3d346cd6dff0340cbe469b34ab126b",
+      "title": "Columbia at the launch pad at night",
+      "scene": "night",
+      "credit": "NASA",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/S89-41095",
+      "imageUrl": "https://images-assets.nasa.gov/image/S89-41095/S89-41095~medium.jpg",
+      "width": 1017,
+      "height": 1280
+    },
+    {
+      "id": "ksc-81pc-137",
+      "sha256": "7c1950b16886bb37abd9203a5b71b36919c95171b6c3e7723631088b31587d46",
+      "title": "Night exposure of Launch Pad A",
+      "scene": "night",
+      "credit": "NASA Kennedy Space Center",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/ksc-81pc-137",
+      "imageUrl": "https://images-assets.nasa.gov/image/ksc-81pc-137/ksc-81pc-137~medium.jpg",
+      "width": 1280,
+      "height": 1010
+    },
+    {
+      "id": "EC01-0204-2",
+      "sha256": "ac39d6feca578bc281a80c9a34f86851fd78d97c48f9322ea616ac76493a8d27",
+      "title": "X-38 airborne test",
+      "scene": "aerial",
+      "credit": "NASA / Jim Ross",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sourceUrl": "https://images.nasa.gov/details/EC01-0204-2",
+      "imageUrl": "https://images-assets.nasa.gov/image/EC01-0204-2/EC01-0204-2~medium.jpg",
+      "width": 1280,
+      "height": 1024
+    },
+    {
+      "id": "brick-wall-texture",
+      "sha256": "1a76772e1efab6073f5c85975bdb7488410a9485dd8a3edf73abc9ee5092f237",
+      "title": "087 Red brick wall background, brick wall texture free photo with attribution",
+      "scene": "texture",
+      "credit": "Marek Slusarczyk (Tupungato)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:087_Red_brick_wall_background,_brick_wall_texture_free_photo_with_attribution.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/087_Red_brick_wall_background%2C_brick_wall_texture_free_photo_with_attribution.jpg/960px-087_Red_brick_wall_background%2C_brick_wall_texture_free_photo_with_attribution.jpg",
+      "width": 960,
+      "height": 640
+    },
+    {
+      "id": "brick-wall-building",
+      "sha256": "173c1f7a0ba362fff21b2980b59bd95048d13ff3a9fd1d1a24004a1cfa391a24",
+      "title": "Brick Wall Building",
+      "scene": "texture",
+      "credit": "Bango Textures",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brick_Wall_Building.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Brick_Wall_Building.jpg/960px-Brick_Wall_Building.jpg",
+      "width": 960,
+      "height": 640
+    }
+  ],
+  "groups": [
+    {
+      "id": "source",
+      "exposureFactor": 1,
+      "blurRadius": 0,
+      "sampleCount": 14,
+      "medianMeanLuma": 112.06,
+      "medianDarkPercent": 20.47,
+      "medianBlurScore": 1786.57,
+      "flaggedDark": 3,
+      "meanBaselineFlaggedDark": 3,
+      "flaggedBlur": 0,
+      "newDarkFlags": 0,
+      "newMeanBaselineFlags": 0,
+      "newBlurFlags": 0
+    },
+    {
+      "id": "dim",
+      "exposureFactor": 0.55,
+      "blurRadius": 0,
+      "sampleCount": 14,
+      "medianMeanLuma": 61.42,
+      "medianDarkPercent": 42.75,
+      "medianBlurScore": 542.29,
+      "flaggedDark": 5,
+      "meanBaselineFlaggedDark": 10,
+      "flaggedBlur": 0,
+      "newDarkFlags": 2,
+      "newMeanBaselineFlags": 7,
+      "newBlurFlags": 0
+    },
+    {
+      "id": "dark",
+      "exposureFactor": 0.28,
+      "blurRadius": 0,
+      "sampleCount": 14,
+      "medianMeanLuma": 31,
+      "medianDarkPercent": 82.03,
+      "medianBlurScore": 142.41,
+      "flaggedDark": 13,
+      "meanBaselineFlaggedDark": 14,
+      "flaggedBlur": 4,
+      "newDarkFlags": 10,
+      "newMeanBaselineFlags": 11,
+      "newBlurFlags": 4
+    },
+    {
+      "id": "mild-blur",
+      "exposureFactor": 1,
+      "blurRadius": 2,
+      "sampleCount": 14,
+      "medianMeanLuma": 112.05,
+      "medianDarkPercent": 17.06,
+      "medianBlurScore": 45.91,
+      "flaggedDark": 3,
+      "meanBaselineFlaggedDark": 3,
+      "flaggedBlur": 13,
+      "newDarkFlags": 0,
+      "newMeanBaselineFlags": 0,
+      "newBlurFlags": 13
+    },
+    {
+      "id": "heavy-blur",
+      "exposureFactor": 1,
+      "blurRadius": 5,
+      "sampleCount": 14,
+      "medianMeanLuma": 112.08,
+      "medianDarkPercent": 14.04,
+      "medianBlurScore": 6.91,
+      "flaggedDark": 3,
+      "meanBaselineFlaggedDark": 3,
+      "flaggedBlur": 14,
+      "newDarkFlags": 0,
+      "newMeanBaselineFlags": 0,
+      "newBlurFlags": 14
+    },
+    {
+      "id": "dark-and-blur",
+      "exposureFactor": 0.28,
+      "blurRadius": 5,
+      "sampleCount": 14,
+      "medianMeanLuma": 30.97,
+      "medianDarkPercent": 91.38,
+      "medianBlurScore": 1.86,
+      "flaggedDark": 13,
+      "meanBaselineFlaggedDark": 14,
+      "flaggedBlur": 14,
+      "newDarkFlags": 10,
+      "newMeanBaselineFlags": 11,
+      "newBlurFlags": 14
+    }
+  ],
+  "records": [
+    {
+      "sourceId": "SSC-20030619-S03206",
+      "treatmentId": "source",
+      "meanLuma": 113.0262,
+      "darkPercent": 22.6734,
+      "blurScore": 3773.4246,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "SSC-20030619-S03206",
+      "treatmentId": "dim",
+      "meanLuma": 61.953,
+      "darkPercent": 42.721,
+      "blurScore": 1143.5458,
+      "issues": [],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "SSC-20030619-S03206",
+      "treatmentId": "dark",
+      "meanLuma": 31.2834,
+      "darkPercent": 76.7988,
+      "blurScore": 297.7489,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "SSC-20030619-S03206",
+      "treatmentId": "mild-blur",
+      "meanLuma": 113.0179,
+      "darkPercent": 17.6944,
+      "blurScore": 117.8522,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "SSC-20030619-S03206",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 113.0178,
+      "darkPercent": 14.2969,
+      "blurScore": 22.2286,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "SSC-20030619-S03206",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 31.2115,
+      "darkPercent": 80.585,
+      "blurScore": 2.99,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-99pp1404",
+      "treatmentId": "source",
+      "meanLuma": 111.0959,
+      "darkPercent": 18.2736,
+      "blurScore": 665.5944,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-99pp1404",
+      "treatmentId": "dim",
+      "meanLuma": 60.8952,
+      "darkPercent": 41.4063,
+      "blurScore": 203.2163,
+      "issues": [],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-99pp1404",
+      "treatmentId": "dark",
+      "meanLuma": 30.7255,
+      "darkPercent": 79.4843,
+      "blurScore": 53.9799,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-99pp1404",
+      "treatmentId": "mild-blur",
+      "meanLuma": 111.0905,
+      "darkPercent": 16.045,
+      "blurScore": 26.2478,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-99pp1404",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 111.134,
+      "darkPercent": 13.7509,
+      "blurScore": 5.4313,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-99pp1404",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 30.7305,
+      "darkPercent": 80.7442,
+      "blurScore": 1.9581,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-99padig041",
+      "treatmentId": "source",
+      "meanLuma": 81.4433,
+      "darkPercent": 42.8047,
+      "blurScore": 1712.0485,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-99padig041",
+      "treatmentId": "dim",
+      "meanLuma": 44.5885,
+      "darkPercent": 62.8301,
+      "blurScore": 519.3218,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-99padig041",
+      "treatmentId": "dark",
+      "meanLuma": 22.4769,
+      "darkPercent": 84.5742,
+      "blurScore": 136.2893,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-99padig041",
+      "treatmentId": "mild-blur",
+      "meanLuma": 81.4563,
+      "darkPercent": 38.9902,
+      "blurScore": 53.4329,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-99padig041",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 81.6067,
+      "darkPercent": 35.4199,
+      "blurScore": 8.7277,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-99padig041",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 22.5301,
+      "darkPercent": 87.2246,
+      "blurScore": 2.1826,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "00pp1966",
+      "treatmentId": "source",
+      "meanLuma": 118.7972,
+      "darkPercent": 8.4513,
+      "blurScore": 1914.2063,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "00pp1966",
+      "treatmentId": "dim",
+      "meanLuma": 65.141,
+      "darkPercent": 42.778,
+      "blurScore": 579.8111,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "00pp1966",
+      "treatmentId": "dark",
+      "meanLuma": 32.817,
+      "darkPercent": 74.3199,
+      "blurScore": 151.4621,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "00pp1966",
+      "treatmentId": "mild-blur",
+      "meanLuma": 118.7898,
+      "darkPercent": 5.3355,
+      "blurScore": 48.4665,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "00pp1966",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 118.7691,
+      "darkPercent": 3.7615,
+      "blurScore": 7.5806,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "00pp1966",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 32.7907,
+      "darkPercent": 81.7004,
+      "blurScore": 1.8582,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "ARC-2008-ACD08-0105-030",
+      "treatmentId": "source",
+      "meanLuma": 126.7647,
+      "darkPercent": 0.8387,
+      "blurScore": 1861.0984,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "ARC-2008-ACD08-0105-030",
+      "treatmentId": "dim",
+      "meanLuma": 69.5114,
+      "darkPercent": 15.193,
+      "blurScore": 565.2638,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "ARC-2008-ACD08-0105-030",
+      "treatmentId": "dark",
+      "meanLuma": 35.1665,
+      "darkPercent": 90.4917,
+      "blurScore": 148.5345,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "ARC-2008-ACD08-0105-030",
+      "treatmentId": "mild-blur",
+      "meanLuma": 126.7721,
+      "darkPercent": 0.0391,
+      "blurScore": 43.3631,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "ARC-2008-ACD08-0105-030",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 126.7894,
+      "darkPercent": 0,
+      "blurScore": 6.1653,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "ARC-2008-ACD08-0105-030",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 35.1826,
+      "darkPercent": 96.2017,
+      "blurScore": 1.8684,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-20210113-PH-JBS01_0320",
+      "treatmentId": "source",
+      "meanLuma": 116.5314,
+      "darkPercent": 17.8248,
+      "blurScore": 373.6621,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-20210113-PH-JBS01_0320",
+      "treatmentId": "dim",
+      "meanLuma": 63.9472,
+      "darkPercent": 42.0299,
+      "blurScore": 114.6818,
+      "issues": [],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-20210113-PH-JBS01_0320",
+      "treatmentId": "dark",
+      "meanLuma": 32.3843,
+      "darkPercent": 65.1613,
+      "blurScore": 31.1173,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-20210113-PH-JBS01_0320",
+      "treatmentId": "mild-blur",
+      "meanLuma": 116.5257,
+      "darkPercent": 16.42,
+      "blurScore": 13.3015,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-20210113-PH-JBS01_0320",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 116.5147,
+      "darkPercent": 13.7907,
+      "blurScore": 3.3941,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-20210113-PH-JBS01_0320",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 32.3583,
+      "darkPercent": 67.2309,
+      "blurScore": 1.2661,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "2010-3134",
+      "treatmentId": "source",
+      "meanLuma": 153.0198,
+      "darkPercent": 8.0455,
+      "blurScore": 1335.0765,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "2010-3134",
+      "treatmentId": "dim",
+      "meanLuma": 83.9403,
+      "darkPercent": 16.7238,
+      "blurScore": 405.2145,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "2010-3134",
+      "treatmentId": "dark",
+      "meanLuma": 42.614,
+      "darkPercent": 49.4152,
+      "blurScore": 105.9679,
+      "issues": [],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "2010-3134",
+      "treatmentId": "mild-blur",
+      "meanLuma": 153.0106,
+      "darkPercent": 5.6218,
+      "blurScore": 38.6049,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "2010-3134",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 152.9461,
+      "darkPercent": 3.9314,
+      "blurScore": 6.241,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "2010-3134",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 42.6324,
+      "darkPercent": 54.1461,
+      "blurScore": 1.7261,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-04pd1296",
+      "treatmentId": "source",
+      "meanLuma": 109.218,
+      "darkPercent": 32.4288,
+      "blurScore": 2338.3251,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-04pd1296",
+      "treatmentId": "dim",
+      "meanLuma": 59.8375,
+      "darkPercent": 50.7077,
+      "blurScore": 709.3153,
+      "issues": [],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-04pd1296",
+      "treatmentId": "dark",
+      "meanLuma": 30.2517,
+      "darkPercent": 73.511,
+      "blurScore": 185.4958,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "KSC-04pd1296",
+      "treatmentId": "mild-blur",
+      "meanLuma": 109.1913,
+      "darkPercent": 30.0368,
+      "blurScore": 55.5672,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-04pd1296",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 109.2193,
+      "darkPercent": 27.4012,
+      "blurScore": 8.4619,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "KSC-04pd1296",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 30.2692,
+      "darkPercent": 75.3102,
+      "blurScore": 1.9483,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "iss040e091231",
+      "treatmentId": "source",
+      "meanLuma": 9.5014,
+      "darkPercent": 96.0662,
+      "blurScore": 401.8983,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "iss040e091231",
+      "treatmentId": "dim",
+      "meanLuma": 5.2292,
+      "darkPercent": 99.4968,
+      "blurScore": 122.3296,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "iss040e091231",
+      "treatmentId": "dark",
+      "meanLuma": 2.5841,
+      "darkPercent": 99.9954,
+      "blurScore": 32.8347,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "iss040e091231",
+      "treatmentId": "mild-blur",
+      "meanLuma": 9.5274,
+      "darkPercent": 97.8332,
+      "blurScore": 7.0719,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "iss040e091231",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 9.5064,
+      "darkPercent": 98.9384,
+      "blurScore": 1.6003,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "iss040e091231",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 2.5669,
+      "darkPercent": 100,
+      "blurScore": 0.7803,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "S89-41095",
+      "treatmentId": "source",
+      "meanLuma": 47.1629,
+      "darkPercent": 64.94,
+      "blurScore": 2482.2034,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "S89-41095",
+      "treatmentId": "dim",
+      "meanLuma": 25.7734,
+      "darkPercent": 79.5663,
+      "blurScore": 752.9556,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "S89-41095",
+      "treatmentId": "dark",
+      "meanLuma": 12.8956,
+      "darkPercent": 92.6031,
+      "blurScore": 195.938,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "S89-41095",
+      "treatmentId": "mild-blur",
+      "meanLuma": 47.1615,
+      "darkPercent": 62.3749,
+      "blurScore": 57.0375,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "S89-41095",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 47.1406,
+      "darkPercent": 60.3583,
+      "blurScore": 8.9134,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "S89-41095",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 12.8972,
+      "darkPercent": 95.7474,
+      "blurScore": 1.7961,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "ksc-81pc-137",
+      "treatmentId": "source",
+      "meanLuma": 32.634,
+      "darkPercent": 76.1119,
+      "blurScore": 1265.1972,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "ksc-81pc-137",
+      "treatmentId": "dim",
+      "meanLuma": 17.7866,
+      "darkPercent": 86.2604,
+      "blurScore": 383.9886,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "ksc-81pc-137",
+      "treatmentId": "dark",
+      "meanLuma": 8.689,
+      "darkPercent": 96.0338,
+      "blurScore": 100.5181,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "ksc-81pc-137",
+      "treatmentId": "mild-blur",
+      "meanLuma": 32.6311,
+      "darkPercent": 75.3964,
+      "blurScore": 32.1308,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "ksc-81pc-137",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 32.6233,
+      "darkPercent": 74.8685,
+      "blurScore": 5.3269,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "ksc-81pc-137",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 8.6802,
+      "darkPercent": 98.9209,
+      "blurScore": 1.3785,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "EC01-0204-2",
+      "treatmentId": "source",
+      "meanLuma": 80.1569,
+      "darkPercent": 29.8342,
+      "blurScore": 423.6098,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "EC01-0204-2",
+      "treatmentId": "dim",
+      "meanLuma": 43.9182,
+      "darkPercent": 62.4714,
+      "blurScore": 129.6386,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "EC01-0204-2",
+      "treatmentId": "dark",
+      "meanLuma": 22.1197,
+      "darkPercent": 94.2969,
+      "blurScore": 34.7379,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "EC01-0204-2",
+      "treatmentId": "mild-blur",
+      "meanLuma": 80.1703,
+      "darkPercent": 28.9196,
+      "blurScore": 14.5981,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "EC01-0204-2",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 80.2087,
+      "darkPercent": 27.5705,
+      "blurScore": 3.247,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "EC01-0204-2",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 22.1113,
+      "darkPercent": 97.3056,
+      "blurScore": 1.0593,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "brick-wall-texture",
+      "treatmentId": "source",
+      "meanLuma": 118.5041,
+      "darkPercent": 1.1924,
+      "blurScore": 3021.0044,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "brick-wall-texture",
+      "treatmentId": "dim",
+      "meanLuma": 64.9588,
+      "darkPercent": 42.0207,
+      "blurScore": 915.5523,
+      "issues": [],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "brick-wall-texture",
+      "treatmentId": "dark",
+      "meanLuma": 32.8189,
+      "darkPercent": 75.1439,
+      "blurScore": 238.9714,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "brick-wall-texture",
+      "treatmentId": "mild-blur",
+      "meanLuma": 118.5043,
+      "darkPercent": 0,
+      "blurScore": 78.0811,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "brick-wall-texture",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 118.4797,
+      "darkPercent": 0,
+      "blurScore": 12.6484,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "brick-wall-texture",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 32.8314,
+      "darkPercent": 96.4067,
+      "blurScore": 2.5809,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "brick-wall-building",
+      "treatmentId": "source",
+      "meanLuma": 131.7441,
+      "darkPercent": 3.4951,
+      "blurScore": 3059.9397,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "brick-wall-building",
+      "treatmentId": "dim",
+      "meanLuma": 72.2489,
+      "darkPercent": 11.3121,
+      "blurScore": 927.4212,
+      "issues": [],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "brick-wall-building",
+      "treatmentId": "dark",
+      "meanLuma": 36.5378,
+      "darkPercent": 88.263,
+      "blurScore": 241.7738,
+      "issues": [
+        "dark"
+      ],
+      "meanBaselineDark": true
+    },
+    {
+      "sourceId": "brick-wall-building",
+      "treatmentId": "mild-blur",
+      "meanLuma": 131.7379,
+      "darkPercent": 0.7653,
+      "blurScore": 49.3229,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "brick-wall-building",
+      "treatmentId": "heavy-blur",
+      "meanLuma": 131.6828,
+      "darkPercent": 0.0206,
+      "blurScore": 7.8529,
+      "issues": [
+        "blur"
+      ],
+      "meanBaselineDark": false
+    },
+    {
+      "sourceId": "brick-wall-building",
+      "treatmentId": "dark-and-blur",
+      "meanLuma": 36.5342,
+      "darkPercent": 95.5341,
+      "blurScore": 2.1291,
+      "issues": [
+        "dark",
+        "blur"
+      ],
+      "meanBaselineDark": true
+    }
+  ]
+}

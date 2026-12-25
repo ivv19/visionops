@@ -1,0 +1,2335 @@
+{
+  "scope": "离线触屏模拟，按标注区域逐行识别。NFKC 规范化后移除空白并忽略大小写，空结果计入总数。通过标记仅表示流程验收通过，识别统计仅适用于这些样片。人工修改值仅用于验证导出。",
+  "html": "VisionOps.html",
+  "dataset": "holdout",
+  "sha256": "57e8121c0c2b63f75acaa748d3734bc7930c017b58c11fdad09de275dd0c8b40",
+  "sources": [
+    "scripts/ocr-holdout/plates.json",
+    "scripts/ocr-holdout/meters.json"
+  ],
+  "photos": [
+    {
+      "file": "plate-01.jpg",
+      "title": "Tesla V3 Supercharger Nameplate.jpg",
+      "credit": "JohnnyOneSpeed",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_V3_Supercharger_Nameplate.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Tesla_V3_Supercharger_Nameplate.jpg",
+      "changes": "仅重命名，保留原始 JPEG 文件，未编辑图像。",
+      "sha256": "97583808ceb1dce25bcf002e96ae45e87796c90c568dba8e507a0379f14338ba"
+    },
+    {
+      "file": "plate-02.jpg",
+      "title": "Darunta Generator Data Plate -2 Turbine.JPG",
+      "credit": "Ericwmoore2000",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darunta_Generator_Data_Plate_-2_Turbine.JPG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Darunta_Generator_Data_Plate_-2_Turbine.JPG",
+      "changes": "仅重命名，保留原始 JPEG 文件，未编辑图像。",
+      "sha256": "2fc68c58d236d9262e8f98d1f6719a82f96425f826a94e06d104cfdf4607c62f"
+    },
+    {
+      "file": "plate-03.jpg",
+      "title": "Specification Plate - GE Electric Generator - Birla Industrial & Technological Museum - Kolkata 2014-01-23 7098.JPG",
+      "credit": "Biswarup Ganguly",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Specification_Plate_-_GE_Electric_Generator_-_Birla_Industrial_%26_Technological_Museum_-_Kolkata_2014-01-23_7098.JPG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Specification_Plate_-_GE_Electric_Generator_-_Birla_Industrial_%26_Technological_Museum_-_Kolkata_2014-01-23_7098.JPG",
+      "changes": "仅重命名，保留原始 JPEG 文件，未编辑图像。",
+      "sha256": "2a74f4cb2c21fa9240c41d35a76d4784dc7cc8a62a6d84bee54270a2e4129bca"
+    },
+    {
+      "file": "meter-01.jpg",
+      "title": "Solid-state electricity meter",
+      "credit": "Skatebiker",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solid-state-electricity-meter.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Solid-state-electricity-meter.jpg",
+      "changes": "保留 Wikimedia Commons 原始 JPEG，仅更改本地文件名。",
+      "sha256": "8fbdf8db13652eef8d2104e80296b2b73143a188834a3938718536b8bdbd463b"
+    },
+    {
+      "file": "meter-02.jpg",
+      "title": "AVO Model 8 Mk7 P4 by Megger",
+      "credit": "Megger Ltd.",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AVO_Model_8_Mk7_P4_by_Megger.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/AVO_Model_8_Mk7_P4_by_Megger.jpg",
+      "changes": "保留 Wikimedia Commons 原始 JPEG，仅更改本地文件名。",
+      "sha256": "51c88f1fc26be5578eb6c580d55c10fcf7fce63e1abce45b09f543a6307d0cfc"
+    },
+    {
+      "file": "meter-03.jpg",
+      "title": "Clampmeter Fluke 337",
+      "credit": "Harke",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clampmeter_Fluke_337.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Clampmeter_Fluke_337.jpg",
+      "changes": "保留 Wikimedia Commons 原始 JPEG，仅更改本地文件名。",
+      "sha256": "bee9b4ad42544e9dc4b7abea1b593368bbdc8c5f4e804e5d9437d610bc132d09"
+    }
+  ],
+  "benchmark": [
+    "scripts/ocr-holdout/plates.json",
+    "scripts/ocr-holdout/meters.json"
+  ],
+  "benchmarkSha256": [
+    "7ae286745ffb3e68a7b7cba6c6ded0fff65f7f34cd13a191dc81e534dc323dba",
+    "d5eccff2416137f8a4a5c6262029e808259be3a1e5315d8c8934fcb0abec5ae1"
+  ],
+  "runs": [
+    {
+      "engine": "chromium",
+      "passed": true,
+      "version": "151.0.7922.34",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "total": 35,
+      "prefilled": 19,
+      "incorrectPrefills": 0,
+      "literalMatches": 20,
+      "exactMatches": 22,
+      "empty": 5,
+      "failures": [
+        {
+          "field": "通风要求",
+          "expected": "VENTILATION NOT REQUIRED",
+          "region": {
+            "x": 0.2760417,
+            "y": 0.1270567,
+            "width": 0.4125,
+            "height": 0.0301645
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "_ VENTILATION NOT REQUIRED",
+          "confidence": "84",
+          "exact": false
+        },
+        {
+          "field": "输出功率",
+          "expected": "250 kW",
+          "region": {
+            "x": 0.7302083,
+            "y": 0.3171846,
+            "width": 0.0822917,
+            "height": 0.0127971
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "输入频率",
+          "expected": "50/60 Hz",
+          "region": {
+            "x": 0.4072917,
+            "y": 0.3656307,
+            "width": 0.08125,
+            "height": 0.0137112
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "-50/60 Hz",
+          "confidence": "67",
+          "exact": false
+        },
+        {
+          "field": "额定容量数值",
+          "expected": "4800",
+          "region": {
+            "x": 0.4625,
+            "y": 0.3972222,
+            "width": 0.084375,
+            "height": 0.0527778
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "额定电压数值",
+          "expected": "6300",
+          "region": {
+            "x": 0.6239583,
+            "y": 0.3958333,
+            "width": 0.0854167,
+            "height": 0.05
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "4 * | 0 i )",
+          "confidence": "44",
+          "exact": false
+        },
+        {
+          "field": "额定电流数值",
+          "expected": "440",
+          "region": {
+            "x": 0.7697917,
+            "y": 0.3875,
+            "width": 0.0645833,
+            "height": 0.0555556
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "LO",
+          "confidence": "12",
+          "exact": false
+        },
+        {
+          "field": "厂名首个实词",
+          "expected": "GENERAL",
+          "region": {
+            "x": 0.25625,
+            "y": 0.2270948,
+            "width": 0.1333333,
+            "height": 0.0759593
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "厂名第二个实词",
+          "expected": "ELECTRIC",
+          "region": {
+            "x": 0.390625,
+            "y": 0.2482381,
+            "width": 0.1473958,
+            "height": 0.0845732
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "印度第二个城市名",
+          "expected": "MADRAS",
+          "region": {
+            "x": 0.3958333,
+            "y": 0.3163665,
+            "width": 0.1432292,
+            "height": 0.0814409
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": ": ADRAS",
+          "confidence": "30",
+          "exact": false
+        },
+        {
+          "field": "印度第三个城市名",
+          "expected": "BOMBAY",
+          "region": {
+            "x": 0.5739583,
+            "y": 0.3429914,
+            "width": 0.1473958,
+            "height": 0.0877056
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "电流单位",
+          "expected": "AMPS",
+          "region": {
+            "x": 0.2927083,
+            "y": 0.5622553,
+            "width": 0.0869792,
+            "height": 0.0595145
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "\\ Alls | T T",
+          "confidence": "57",
+          "exact": false
+        },
+        {
+          "field": "中部标记",
+          "expected": "B6L5",
+          "region": {
+            "x": 0.193069,
+            "y": 0.58125,
+            "width": 0.095297,
+            "height": 0.028125
+          },
+          "file": "meter-01.jpg",
+          "prefilled": false,
+          "text": "B6LS",
+          "confidence": "78",
+          "exact": false
+        },
+        {
+          "field": "显示数值",
+          "expected": "0.0",
+          "region": {
+            "x": 0.510443,
+            "y": 0.65981,
+            "width": 0.160401,
+            "height": 0.059429
+          },
+          "file": "meter-03.jpg",
+          "prefilled": false,
+          "text": "HH",
+          "confidence": "48",
+          "exact": false
+        }
+      ],
+      "results": [
+        {
+          "field": "通风要求",
+          "expected": "VENTILATION NOT REQUIRED",
+          "region": {
+            "x": 0.2760417,
+            "y": 0.1270567,
+            "width": 0.4125,
+            "height": 0.0301645
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "_ VENTILATION NOT REQUIRED",
+          "confidence": "84",
+          "exact": false
+        },
+        {
+          "field": "制造年月",
+          "expected": "JULY 2020",
+          "region": {
+            "x": 0.5541667,
+            "y": 0.214808,
+            "width": 0.0770833,
+            "height": 0.0127971
+          },
+          "file": "plate-01.jpg",
+          "prefilled": true,
+          "text": "JULY 2020",
+          "confidence": "92",
+          "exact": true
+        },
+        {
+          "field": "输出功率",
+          "expected": "250 kW",
+          "region": {
+            "x": 0.7302083,
+            "y": 0.3171846,
+            "width": 0.0822917,
+            "height": 0.0127971
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "输入频率",
+          "expected": "50/60 Hz",
+          "region": {
+            "x": 0.4072917,
+            "y": 0.3656307,
+            "width": 0.08125,
+            "height": 0.0137112
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "-50/60 Hz",
+          "confidence": "67",
+          "exact": false
+        },
+        {
+          "field": "产地",
+          "expected": "Made in the USA",
+          "region": {
+            "x": 0.234375,
+            "y": 0.9122486,
+            "width": 0.1270833,
+            "height": 0.0201097
+          },
+          "file": "plate-01.jpg",
+          "prefilled": true,
+          "text": "Made in the USA",
+          "confidence": "90",
+          "exact": true
+        },
+        {
+          "field": "额定容量数值",
+          "expected": "4800",
+          "region": {
+            "x": 0.4625,
+            "y": 0.3972222,
+            "width": 0.084375,
+            "height": 0.0527778
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "额定电压数值",
+          "expected": "6300",
+          "region": {
+            "x": 0.6239583,
+            "y": 0.3958333,
+            "width": 0.0854167,
+            "height": 0.05
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "4 * | 0 i )",
+          "confidence": "44",
+          "exact": false
+        },
+        {
+          "field": "额定电流数值",
+          "expected": "440",
+          "region": {
+            "x": 0.7697917,
+            "y": 0.3875,
+            "width": 0.0645833,
+            "height": 0.0555556
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "LO",
+          "confidence": "12",
+          "exact": false
+        },
+        {
+          "field": "低温工况容量数值",
+          "expected": "5300",
+          "region": {
+            "x": 0.4520833,
+            "y": 0.6,
+            "width": 0.0864583,
+            "height": 0.05
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "5300",
+          "confidence": "37",
+          "exact": true
+        },
+        {
+          "field": "标准编号",
+          "expected": "5616-50",
+          "region": {
+            "x": 0.5,
+            "y": 0.6888889,
+            "width": 0.134375,
+            "height": 0.0555556
+          },
+          "file": "plate-02.jpg",
+          "prefilled": true,
+          "text": "5616-50",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "厂名首个实词",
+          "expected": "GENERAL",
+          "region": {
+            "x": 0.25625,
+            "y": 0.2270948,
+            "width": 0.1333333,
+            "height": 0.0759593
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "厂名第二个实词",
+          "expected": "ELECTRIC",
+          "region": {
+            "x": 0.390625,
+            "y": 0.2482381,
+            "width": 0.1473958,
+            "height": 0.0845732
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "印度第二个城市名",
+          "expected": "MADRAS",
+          "region": {
+            "x": 0.3958333,
+            "y": 0.3163665,
+            "width": 0.1432292,
+            "height": 0.0814409
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": ": ADRAS",
+          "confidence": "30",
+          "exact": false
+        },
+        {
+          "field": "印度第三个城市名",
+          "expected": "BOMBAY",
+          "region": {
+            "x": 0.5739583,
+            "y": 0.3429914,
+            "width": 0.1473958,
+            "height": 0.0877056
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "电流单位",
+          "expected": "AMPS",
+          "region": {
+            "x": 0.2927083,
+            "y": 0.5622553,
+            "width": 0.0869792,
+            "height": 0.0595145
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "\\ Alls | T T",
+          "confidence": "57",
+          "exact": false
+        },
+        {
+          "field": "电压和频率",
+          "expected": "230V 50 Hz",
+          "region": {
+            "x": 0.272277,
+            "y": 0.496875,
+            "width": 0.128713,
+            "height": 0.021875
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "230V 50 Hz",
+          "confidence": "92",
+          "exact": true
+        },
+        {
+          "field": "电流范围",
+          "expected": "5 - 65 A",
+          "region": {
+            "x": 0.273515,
+            "y": 0.51875,
+            "width": 0.087871,
+            "height": 0.016667
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "5-65A",
+          "confidence": "90",
+          "exact": true
+        },
+        {
+          "field": "标准号",
+          "expected": "IEC 61036",
+          "region": {
+            "x": 0.273515,
+            "y": 0.535417,
+            "width": 0.111386,
+            "height": 0.01875
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "IEC 61036",
+          "confidence": "95",
+          "exact": true
+        },
+        {
+          "field": "左侧标记",
+          "expected": "T6139",
+          "region": {
+            "x": 0.125,
+            "y": 0.522917,
+            "width": 0.092822,
+            "height": 0.023958
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "T6139",
+          "confidence": "92",
+          "exact": true
+        },
+        {
+          "field": "右上方编码",
+          "expected": "686-162-RK-80",
+          "region": {
+            "x": 0.413366,
+            "y": 0.496875,
+            "width": 0.159653,
+            "height": 0.020833
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "686-162-RK-80",
+          "confidence": "90",
+          "exact": true
+        },
+        {
+          "field": "中部标记",
+          "expected": "B6L5",
+          "region": {
+            "x": 0.193069,
+            "y": 0.58125,
+            "width": 0.095297,
+            "height": 0.028125
+          },
+          "file": "meter-01.jpg",
+          "prefilled": false,
+          "text": "B6LS",
+          "confidence": "78",
+          "exact": false
+        },
+        {
+          "field": "左侧按钮标记",
+          "expected": "Cut Out",
+          "region": {
+            "x": 0.705426,
+            "y": 0.465146,
+            "width": 0.091473,
+            "height": 0.025349
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "Cut Out",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "右侧按钮标记",
+          "expected": "Rev MC",
+          "region": {
+            "x": 0.834109,
+            "y": 0.461343,
+            "width": 0.082171,
+            "height": 0.025349
+          },
+          "file": "meter-02.jpg",
+          "prefilled": false,
+          "text": "RevMC",
+          "confidence": "82",
+          "exact": true
+        },
+        {
+          "field": "仪表名称",
+          "expected": "AVOMETER EIGHT",
+          "region": {
+            "x": 0.417054,
+            "y": 0.518378,
+            "width": 0.255814,
+            "height": 0.026616
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "AVOMETER EIGHT",
+          "confidence": "93",
+          "exact": true
+        },
+        {
+          "field": "型号后缀",
+          "expected": "Mk.7",
+          "region": {
+            "x": 0.496124,
+            "y": 0.543726,
+            "width": 0.096124,
+            "height": 0.025349
+          },
+          "file": "meter-02.jpg",
+          "prefilled": false,
+          "text": "Mk.7",
+          "confidence": "75",
+          "exact": true
+        },
+        {
+          "field": "右侧旋钮标记",
+          "expected": "DC",
+          "region": {
+            "x": 0.728682,
+            "y": 0.617237,
+            "width": 0.04186,
+            "height": 0.019011
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "DC",
+          "confidence": "95",
+          "exact": true
+        },
+        {
+          "field": "右接线端标记",
+          "expected": "COMMON",
+          "region": {
+            "x": 0.793798,
+            "y": 0.87706,
+            "width": 0.083721,
+            "height": 0.027883
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "COMMON",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "频率单位",
+          "expected": "Hz",
+          "region": {
+            "x": 0.625731,
+            "y": 0.357333,
+            "width": 0.060986,
+            "height": 0.018286
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "Hz",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "旋钮关机标记",
+          "expected": "OFF",
+          "region": {
+            "x": 0.39599,
+            "y": 0.55619,
+            "width": 0.088555,
+            "height": 0.021333
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "OFF",
+          "confidence": "93",
+          "exact": true
+        },
+        {
+          "field": "显示数值",
+          "expected": "0.0",
+          "region": {
+            "x": 0.510443,
+            "y": 0.65981,
+            "width": 0.160401,
+            "height": 0.059429
+          },
+          "file": "meter-03.jpg",
+          "prefilled": false,
+          "text": "HH",
+          "confidence": "48",
+          "exact": false
+        },
+        {
+          "field": "左侧按键",
+          "expected": "ZERO",
+          "region": {
+            "x": 0.333333,
+            "y": 0.759238,
+            "width": 0.073517,
+            "height": 0.013333
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "ZERO",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "中间按键",
+          "expected": "INRUSH",
+          "region": {
+            "x": 0.451128,
+            "y": 0.758476,
+            "width": 0.087719,
+            "height": 0.013333
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "INRUSH",
+          "confidence": "92",
+          "exact": true
+        },
+        {
+          "field": "右侧按键",
+          "expected": "MIN MAX",
+          "region": {
+            "x": 0.577277,
+            "y": 0.758857,
+            "width": 0.090226,
+            "height": 0.012952
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "MIN MAX",
+          "confidence": "94",
+          "exact": true
+        },
+        {
+          "field": "品牌及型号",
+          "expected": "FLUKE 337",
+          "region": {
+            "x": 0.339181,
+            "y": 0.80381,
+            "width": 0.31746,
+            "height": 0.023619
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "FLUKE 337",
+          "confidence": "94",
+          "exact": true
+        },
+        {
+          "field": "仪表名称",
+          "expected": "TRUE RMS CLAMP METER",
+          "region": {
+            "x": 0.329992,
+            "y": 0.828952,
+            "width": 0.338346,
+            "height": 0.016762
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "TRUE RMS CLAMP METER",
+          "confidence": "95",
+          "exact": true
+        }
+      ],
+      "csv": {
+        "filename": "VisionOps-读数表.csv",
+        "rows": 1,
+        "file": "meter-03.jpg",
+        "field": "手工核对值",
+        "value": "TEST-007"
+      }
+    },
+    {
+      "engine": "firefox",
+      "passed": true,
+      "version": "159.0",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "total": 35,
+      "prefilled": 19,
+      "incorrectPrefills": 0,
+      "literalMatches": 20,
+      "exactMatches": 22,
+      "empty": 5,
+      "failures": [
+        {
+          "field": "通风要求",
+          "expected": "VENTILATION NOT REQUIRED",
+          "region": {
+            "x": 0.2760417,
+            "y": 0.1270567,
+            "width": 0.4125,
+            "height": 0.0301645
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "_ VENTILATION NOT REQUIRED",
+          "confidence": "84",
+          "exact": false
+        },
+        {
+          "field": "输出功率",
+          "expected": "250 kW",
+          "region": {
+            "x": 0.7302083,
+            "y": 0.3171846,
+            "width": 0.0822917,
+            "height": 0.0127971
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "额定容量数值",
+          "expected": "4800",
+          "region": {
+            "x": 0.4625,
+            "y": 0.3972222,
+            "width": 0.084375,
+            "height": 0.0527778
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "额定电压数值",
+          "expected": "6300",
+          "region": {
+            "x": 0.6239583,
+            "y": 0.3958333,
+            "width": 0.0854167,
+            "height": 0.05
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "4 * | 0 i )",
+          "confidence": "44",
+          "exact": false
+        },
+        {
+          "field": "额定电流数值",
+          "expected": "440",
+          "region": {
+            "x": 0.7697917,
+            "y": 0.3875,
+            "width": 0.0645833,
+            "height": 0.0555556
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "LO",
+          "confidence": "12",
+          "exact": false
+        },
+        {
+          "field": "厂名首个实词",
+          "expected": "GENERAL",
+          "region": {
+            "x": 0.25625,
+            "y": 0.2270948,
+            "width": 0.1333333,
+            "height": 0.0759593
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "厂名第二个实词",
+          "expected": "ELECTRIC",
+          "region": {
+            "x": 0.390625,
+            "y": 0.2482381,
+            "width": 0.1473958,
+            "height": 0.0845732
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "印度第二个城市名",
+          "expected": "MADRAS",
+          "region": {
+            "x": 0.3958333,
+            "y": 0.3163665,
+            "width": 0.1432292,
+            "height": 0.0814409
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": ": ADRAS",
+          "confidence": "30",
+          "exact": false
+        },
+        {
+          "field": "印度第三个城市名",
+          "expected": "BOMBAY",
+          "region": {
+            "x": 0.5739583,
+            "y": 0.3429914,
+            "width": 0.1473958,
+            "height": 0.0877056
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "电流单位",
+          "expected": "AMPS",
+          "region": {
+            "x": 0.2927083,
+            "y": 0.5622553,
+            "width": 0.0869792,
+            "height": 0.0595145
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "\\ Alls | T T",
+          "confidence": "57",
+          "exact": false
+        },
+        {
+          "field": "中部标记",
+          "expected": "B6L5",
+          "region": {
+            "x": 0.193069,
+            "y": 0.58125,
+            "width": 0.095297,
+            "height": 0.028125
+          },
+          "file": "meter-01.jpg",
+          "prefilled": false,
+          "text": "B6LS",
+          "confidence": "71",
+          "exact": false
+        },
+        {
+          "field": "右接线端标记",
+          "expected": "COMMON",
+          "region": {
+            "x": 0.793798,
+            "y": 0.87706,
+            "width": 0.083721,
+            "height": 0.027883
+          },
+          "file": "meter-02.jpg",
+          "prefilled": false,
+          "text": ": COMMON",
+          "confidence": "66",
+          "exact": false
+        },
+        {
+          "field": "显示数值",
+          "expected": "0.0",
+          "region": {
+            "x": 0.510443,
+            "y": 0.65981,
+            "width": 0.160401,
+            "height": 0.059429
+          },
+          "file": "meter-03.jpg",
+          "prefilled": false,
+          "text": "HH",
+          "confidence": "48",
+          "exact": false
+        }
+      ],
+      "results": [
+        {
+          "field": "通风要求",
+          "expected": "VENTILATION NOT REQUIRED",
+          "region": {
+            "x": 0.2760417,
+            "y": 0.1270567,
+            "width": 0.4125,
+            "height": 0.0301645
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "_ VENTILATION NOT REQUIRED",
+          "confidence": "84",
+          "exact": false
+        },
+        {
+          "field": "制造年月",
+          "expected": "JULY 2020",
+          "region": {
+            "x": 0.5541667,
+            "y": 0.214808,
+            "width": 0.0770833,
+            "height": 0.0127971
+          },
+          "file": "plate-01.jpg",
+          "prefilled": true,
+          "text": "JULY 2020",
+          "confidence": "91",
+          "exact": true
+        },
+        {
+          "field": "输出功率",
+          "expected": "250 kW",
+          "region": {
+            "x": 0.7302083,
+            "y": 0.3171846,
+            "width": 0.0822917,
+            "height": 0.0127971
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "输入频率",
+          "expected": "50/60 Hz",
+          "region": {
+            "x": 0.4072917,
+            "y": 0.3656307,
+            "width": 0.08125,
+            "height": 0.0137112
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "50/60 Hz",
+          "confidence": "58",
+          "exact": true
+        },
+        {
+          "field": "产地",
+          "expected": "Made in the USA",
+          "region": {
+            "x": 0.234375,
+            "y": 0.9122486,
+            "width": 0.1270833,
+            "height": 0.0201097
+          },
+          "file": "plate-01.jpg",
+          "prefilled": true,
+          "text": "Made in the USA",
+          "confidence": "89",
+          "exact": true
+        },
+        {
+          "field": "额定容量数值",
+          "expected": "4800",
+          "region": {
+            "x": 0.4625,
+            "y": 0.3972222,
+            "width": 0.084375,
+            "height": 0.0527778
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "额定电压数值",
+          "expected": "6300",
+          "region": {
+            "x": 0.6239583,
+            "y": 0.3958333,
+            "width": 0.0854167,
+            "height": 0.05
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "4 * | 0 i )",
+          "confidence": "44",
+          "exact": false
+        },
+        {
+          "field": "额定电流数值",
+          "expected": "440",
+          "region": {
+            "x": 0.7697917,
+            "y": 0.3875,
+            "width": 0.0645833,
+            "height": 0.0555556
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "LO",
+          "confidence": "12",
+          "exact": false
+        },
+        {
+          "field": "低温工况容量数值",
+          "expected": "5300",
+          "region": {
+            "x": 0.4520833,
+            "y": 0.6,
+            "width": 0.0864583,
+            "height": 0.05
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "5300",
+          "confidence": "37",
+          "exact": true
+        },
+        {
+          "field": "标准编号",
+          "expected": "5616-50",
+          "region": {
+            "x": 0.5,
+            "y": 0.6888889,
+            "width": 0.134375,
+            "height": 0.0555556
+          },
+          "file": "plate-02.jpg",
+          "prefilled": true,
+          "text": "5616-50",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "厂名首个实词",
+          "expected": "GENERAL",
+          "region": {
+            "x": 0.25625,
+            "y": 0.2270948,
+            "width": 0.1333333,
+            "height": 0.0759593
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "厂名第二个实词",
+          "expected": "ELECTRIC",
+          "region": {
+            "x": 0.390625,
+            "y": 0.2482381,
+            "width": 0.1473958,
+            "height": 0.0845732
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "印度第二个城市名",
+          "expected": "MADRAS",
+          "region": {
+            "x": 0.3958333,
+            "y": 0.3163665,
+            "width": 0.1432292,
+            "height": 0.0814409
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": ": ADRAS",
+          "confidence": "30",
+          "exact": false
+        },
+        {
+          "field": "印度第三个城市名",
+          "expected": "BOMBAY",
+          "region": {
+            "x": 0.5739583,
+            "y": 0.3429914,
+            "width": 0.1473958,
+            "height": 0.0877056
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "电流单位",
+          "expected": "AMPS",
+          "region": {
+            "x": 0.2927083,
+            "y": 0.5622553,
+            "width": 0.0869792,
+            "height": 0.0595145
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "\\ Alls | T T",
+          "confidence": "57",
+          "exact": false
+        },
+        {
+          "field": "电压和频率",
+          "expected": "230V 50 Hz",
+          "region": {
+            "x": 0.272277,
+            "y": 0.496875,
+            "width": 0.128713,
+            "height": 0.021875
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "230V 50 Hz",
+          "confidence": "92",
+          "exact": true
+        },
+        {
+          "field": "电流范围",
+          "expected": "5 - 65 A",
+          "region": {
+            "x": 0.273515,
+            "y": 0.51875,
+            "width": 0.087871,
+            "height": 0.016667
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "5-65A",
+          "confidence": "89",
+          "exact": true
+        },
+        {
+          "field": "标准号",
+          "expected": "IEC 61036",
+          "region": {
+            "x": 0.273515,
+            "y": 0.535417,
+            "width": 0.111386,
+            "height": 0.01875
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "IEC 61036",
+          "confidence": "95",
+          "exact": true
+        },
+        {
+          "field": "左侧标记",
+          "expected": "T6139",
+          "region": {
+            "x": 0.125,
+            "y": 0.522917,
+            "width": 0.092822,
+            "height": 0.023958
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "T6139",
+          "confidence": "94",
+          "exact": true
+        },
+        {
+          "field": "右上方编码",
+          "expected": "686-162-RK-80",
+          "region": {
+            "x": 0.413366,
+            "y": 0.496875,
+            "width": 0.159653,
+            "height": 0.020833
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "686-162-RK-80",
+          "confidence": "90",
+          "exact": true
+        },
+        {
+          "field": "中部标记",
+          "expected": "B6L5",
+          "region": {
+            "x": 0.193069,
+            "y": 0.58125,
+            "width": 0.095297,
+            "height": 0.028125
+          },
+          "file": "meter-01.jpg",
+          "prefilled": false,
+          "text": "B6LS",
+          "confidence": "71",
+          "exact": false
+        },
+        {
+          "field": "左侧按钮标记",
+          "expected": "Cut Out",
+          "region": {
+            "x": 0.705426,
+            "y": 0.465146,
+            "width": 0.091473,
+            "height": 0.025349
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "Cut Out",
+          "confidence": "95",
+          "exact": true
+        },
+        {
+          "field": "右侧按钮标记",
+          "expected": "Rev MC",
+          "region": {
+            "x": 0.834109,
+            "y": 0.461343,
+            "width": 0.082171,
+            "height": 0.025349
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "RevMC",
+          "confidence": "86",
+          "exact": true
+        },
+        {
+          "field": "仪表名称",
+          "expected": "AVOMETER EIGHT",
+          "region": {
+            "x": 0.417054,
+            "y": 0.518378,
+            "width": 0.255814,
+            "height": 0.026616
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "AVOMETER EIGHT",
+          "confidence": "93",
+          "exact": true
+        },
+        {
+          "field": "型号后缀",
+          "expected": "Mk.7",
+          "region": {
+            "x": 0.496124,
+            "y": 0.543726,
+            "width": 0.096124,
+            "height": 0.025349
+          },
+          "file": "meter-02.jpg",
+          "prefilled": false,
+          "text": "Mk.7",
+          "confidence": "80",
+          "exact": true
+        },
+        {
+          "field": "右侧旋钮标记",
+          "expected": "DC",
+          "region": {
+            "x": 0.728682,
+            "y": 0.617237,
+            "width": 0.04186,
+            "height": 0.019011
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "DC",
+          "confidence": "95",
+          "exact": true
+        },
+        {
+          "field": "右接线端标记",
+          "expected": "COMMON",
+          "region": {
+            "x": 0.793798,
+            "y": 0.87706,
+            "width": 0.083721,
+            "height": 0.027883
+          },
+          "file": "meter-02.jpg",
+          "prefilled": false,
+          "text": ": COMMON",
+          "confidence": "66",
+          "exact": false
+        },
+        {
+          "field": "频率单位",
+          "expected": "Hz",
+          "region": {
+            "x": 0.625731,
+            "y": 0.357333,
+            "width": 0.060986,
+            "height": 0.018286
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "Hz",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "旋钮关机标记",
+          "expected": "OFF",
+          "region": {
+            "x": 0.39599,
+            "y": 0.55619,
+            "width": 0.088555,
+            "height": 0.021333
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "OFF",
+          "confidence": "92",
+          "exact": true
+        },
+        {
+          "field": "显示数值",
+          "expected": "0.0",
+          "region": {
+            "x": 0.510443,
+            "y": 0.65981,
+            "width": 0.160401,
+            "height": 0.059429
+          },
+          "file": "meter-03.jpg",
+          "prefilled": false,
+          "text": "HH",
+          "confidence": "48",
+          "exact": false
+        },
+        {
+          "field": "左侧按键",
+          "expected": "ZERO",
+          "region": {
+            "x": 0.333333,
+            "y": 0.759238,
+            "width": 0.073517,
+            "height": 0.013333
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "ZERO",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "中间按键",
+          "expected": "INRUSH",
+          "region": {
+            "x": 0.451128,
+            "y": 0.758476,
+            "width": 0.087719,
+            "height": 0.013333
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "INRUSH",
+          "confidence": "92",
+          "exact": true
+        },
+        {
+          "field": "右侧按键",
+          "expected": "MIN MAX",
+          "region": {
+            "x": 0.577277,
+            "y": 0.758857,
+            "width": 0.090226,
+            "height": 0.012952
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "MIN MAX",
+          "confidence": "95",
+          "exact": true
+        },
+        {
+          "field": "品牌及型号",
+          "expected": "FLUKE 337",
+          "region": {
+            "x": 0.339181,
+            "y": 0.80381,
+            "width": 0.31746,
+            "height": 0.023619
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "FLUKE 337",
+          "confidence": "94",
+          "exact": true
+        },
+        {
+          "field": "仪表名称",
+          "expected": "TRUE RMS CLAMP METER",
+          "region": {
+            "x": 0.329992,
+            "y": 0.828952,
+            "width": 0.338346,
+            "height": 0.016762
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "TRUE RMS CLAMP METER",
+          "confidence": "95",
+          "exact": true
+        }
+      ],
+      "csv": {
+        "filename": "VisionOps-读数表.csv",
+        "rows": 1,
+        "file": "meter-03.jpg",
+        "field": "手工核对值",
+        "value": "TEST-007"
+      }
+    },
+    {
+      "engine": "webkit",
+      "passed": true,
+      "version": "27.2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "maxScrollWidth": 390,
+      "externalRequests": 0,
+      "total": 35,
+      "prefilled": 19,
+      "incorrectPrefills": 0,
+      "literalMatches": 20,
+      "exactMatches": 22,
+      "empty": 5,
+      "failures": [
+        {
+          "field": "通风要求",
+          "expected": "VENTILATION NOT REQUIRED",
+          "region": {
+            "x": 0.2760417,
+            "y": 0.1270567,
+            "width": 0.4125,
+            "height": 0.0301645
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "_ VENTILATION NOT REQUIRED",
+          "confidence": "84",
+          "exact": false
+        },
+        {
+          "field": "输出功率",
+          "expected": "250 kW",
+          "region": {
+            "x": 0.7302083,
+            "y": 0.3171846,
+            "width": 0.0822917,
+            "height": 0.0127971
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "输入频率",
+          "expected": "50/60 Hz",
+          "region": {
+            "x": 0.4072917,
+            "y": 0.3656307,
+            "width": 0.08125,
+            "height": 0.0137112
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "-50/60 Hz",
+          "confidence": "49",
+          "exact": false
+        },
+        {
+          "field": "额定容量数值",
+          "expected": "4800",
+          "region": {
+            "x": 0.4625,
+            "y": 0.3972222,
+            "width": 0.084375,
+            "height": 0.0527778
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "额定电压数值",
+          "expected": "6300",
+          "region": {
+            "x": 0.6239583,
+            "y": 0.3958333,
+            "width": 0.0854167,
+            "height": 0.05
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "4 * | 0 i )",
+          "confidence": "44",
+          "exact": false
+        },
+        {
+          "field": "额定电流数值",
+          "expected": "440",
+          "region": {
+            "x": 0.7697917,
+            "y": 0.3875,
+            "width": 0.0645833,
+            "height": 0.0555556
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "LO",
+          "confidence": "12",
+          "exact": false
+        },
+        {
+          "field": "厂名首个实词",
+          "expected": "GENERAL",
+          "region": {
+            "x": 0.25625,
+            "y": 0.2270948,
+            "width": 0.1333333,
+            "height": 0.0759593
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "厂名第二个实词",
+          "expected": "ELECTRIC",
+          "region": {
+            "x": 0.390625,
+            "y": 0.2482381,
+            "width": 0.1473958,
+            "height": 0.0845732
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "印度第二个城市名",
+          "expected": "MADRAS",
+          "region": {
+            "x": 0.3958333,
+            "y": 0.3163665,
+            "width": 0.1432292,
+            "height": 0.0814409
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": ": ADRAS",
+          "confidence": "30",
+          "exact": false
+        },
+        {
+          "field": "印度第三个城市名",
+          "expected": "BOMBAY",
+          "region": {
+            "x": 0.5739583,
+            "y": 0.3429914,
+            "width": 0.1473958,
+            "height": 0.0877056
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "电流单位",
+          "expected": "AMPS",
+          "region": {
+            "x": 0.2927083,
+            "y": 0.5622553,
+            "width": 0.0869792,
+            "height": 0.0595145
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "\\ Alls | T T",
+          "confidence": "57",
+          "exact": false
+        },
+        {
+          "field": "中部标记",
+          "expected": "B6L5",
+          "region": {
+            "x": 0.193069,
+            "y": 0.58125,
+            "width": 0.095297,
+            "height": 0.028125
+          },
+          "file": "meter-01.jpg",
+          "prefilled": false,
+          "text": "B6LS",
+          "confidence": "70",
+          "exact": false
+        },
+        {
+          "field": "显示数值",
+          "expected": "0.0",
+          "region": {
+            "x": 0.510443,
+            "y": 0.65981,
+            "width": 0.160401,
+            "height": 0.059429
+          },
+          "file": "meter-03.jpg",
+          "prefilled": false,
+          "text": "HH",
+          "confidence": "48",
+          "exact": false
+        }
+      ],
+      "results": [
+        {
+          "field": "通风要求",
+          "expected": "VENTILATION NOT REQUIRED",
+          "region": {
+            "x": 0.2760417,
+            "y": 0.1270567,
+            "width": 0.4125,
+            "height": 0.0301645
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "_ VENTILATION NOT REQUIRED",
+          "confidence": "84",
+          "exact": false
+        },
+        {
+          "field": "制造年月",
+          "expected": "JULY 2020",
+          "region": {
+            "x": 0.5541667,
+            "y": 0.214808,
+            "width": 0.0770833,
+            "height": 0.0127971
+          },
+          "file": "plate-01.jpg",
+          "prefilled": true,
+          "text": "JULY 2020",
+          "confidence": "93",
+          "exact": true
+        },
+        {
+          "field": "输出功率",
+          "expected": "250 kW",
+          "region": {
+            "x": 0.7302083,
+            "y": 0.3171846,
+            "width": 0.0822917,
+            "height": 0.0127971
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "输入频率",
+          "expected": "50/60 Hz",
+          "region": {
+            "x": 0.4072917,
+            "y": 0.3656307,
+            "width": 0.08125,
+            "height": 0.0137112
+          },
+          "file": "plate-01.jpg",
+          "prefilled": false,
+          "text": "-50/60 Hz",
+          "confidence": "49",
+          "exact": false
+        },
+        {
+          "field": "产地",
+          "expected": "Made in the USA",
+          "region": {
+            "x": 0.234375,
+            "y": 0.9122486,
+            "width": 0.1270833,
+            "height": 0.0201097
+          },
+          "file": "plate-01.jpg",
+          "prefilled": true,
+          "text": "Made in the USA",
+          "confidence": "90",
+          "exact": true
+        },
+        {
+          "field": "额定容量数值",
+          "expected": "4800",
+          "region": {
+            "x": 0.4625,
+            "y": 0.3972222,
+            "width": 0.084375,
+            "height": 0.0527778
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "额定电压数值",
+          "expected": "6300",
+          "region": {
+            "x": 0.6239583,
+            "y": 0.3958333,
+            "width": 0.0854167,
+            "height": 0.05
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "4 * | 0 i )",
+          "confidence": "44",
+          "exact": false
+        },
+        {
+          "field": "额定电流数值",
+          "expected": "440",
+          "region": {
+            "x": 0.7697917,
+            "y": 0.3875,
+            "width": 0.0645833,
+            "height": 0.0555556
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "LO",
+          "confidence": "12",
+          "exact": false
+        },
+        {
+          "field": "低温工况容量数值",
+          "expected": "5300",
+          "region": {
+            "x": 0.4520833,
+            "y": 0.6,
+            "width": 0.0864583,
+            "height": 0.05
+          },
+          "file": "plate-02.jpg",
+          "prefilled": false,
+          "text": "5300",
+          "confidence": "37",
+          "exact": true
+        },
+        {
+          "field": "标准编号",
+          "expected": "5616-50",
+          "region": {
+            "x": 0.5,
+            "y": 0.6888889,
+            "width": 0.134375,
+            "height": 0.0555556
+          },
+          "file": "plate-02.jpg",
+          "prefilled": true,
+          "text": "5616-50",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "厂名首个实词",
+          "expected": "GENERAL",
+          "region": {
+            "x": 0.25625,
+            "y": 0.2270948,
+            "width": 0.1333333,
+            "height": 0.0759593
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "厂名第二个实词",
+          "expected": "ELECTRIC",
+          "region": {
+            "x": 0.390625,
+            "y": 0.2482381,
+            "width": 0.1473958,
+            "height": 0.0845732
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "印度第二个城市名",
+          "expected": "MADRAS",
+          "region": {
+            "x": 0.3958333,
+            "y": 0.3163665,
+            "width": 0.1432292,
+            "height": 0.0814409
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": ": ADRAS",
+          "confidence": "30",
+          "exact": false
+        },
+        {
+          "field": "印度第三个城市名",
+          "expected": "BOMBAY",
+          "region": {
+            "x": 0.5739583,
+            "y": 0.3429914,
+            "width": 0.1473958,
+            "height": 0.0877056
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "",
+          "confidence": "0",
+          "exact": false
+        },
+        {
+          "field": "电流单位",
+          "expected": "AMPS",
+          "region": {
+            "x": 0.2927083,
+            "y": 0.5622553,
+            "width": 0.0869792,
+            "height": 0.0595145
+          },
+          "file": "plate-03.jpg",
+          "prefilled": false,
+          "text": "\\ Alls | T T",
+          "confidence": "57",
+          "exact": false
+        },
+        {
+          "field": "电压和频率",
+          "expected": "230V 50 Hz",
+          "region": {
+            "x": 0.272277,
+            "y": 0.496875,
+            "width": 0.128713,
+            "height": 0.021875
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "230V 50 Hz",
+          "confidence": "92",
+          "exact": true
+        },
+        {
+          "field": "电流范围",
+          "expected": "5 - 65 A",
+          "region": {
+            "x": 0.273515,
+            "y": 0.51875,
+            "width": 0.087871,
+            "height": 0.016667
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "5-65A",
+          "confidence": "90",
+          "exact": true
+        },
+        {
+          "field": "标准号",
+          "expected": "IEC 61036",
+          "region": {
+            "x": 0.273515,
+            "y": 0.535417,
+            "width": 0.111386,
+            "height": 0.01875
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "IEC 61036",
+          "confidence": "95",
+          "exact": true
+        },
+        {
+          "field": "左侧标记",
+          "expected": "T6139",
+          "region": {
+            "x": 0.125,
+            "y": 0.522917,
+            "width": 0.092822,
+            "height": 0.023958
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "T6139",
+          "confidence": "94",
+          "exact": true
+        },
+        {
+          "field": "右上方编码",
+          "expected": "686-162-RK-80",
+          "region": {
+            "x": 0.413366,
+            "y": 0.496875,
+            "width": 0.159653,
+            "height": 0.020833
+          },
+          "file": "meter-01.jpg",
+          "prefilled": true,
+          "text": "686-162-RK-80",
+          "confidence": "89",
+          "exact": true
+        },
+        {
+          "field": "中部标记",
+          "expected": "B6L5",
+          "region": {
+            "x": 0.193069,
+            "y": 0.58125,
+            "width": 0.095297,
+            "height": 0.028125
+          },
+          "file": "meter-01.jpg",
+          "prefilled": false,
+          "text": "B6LS",
+          "confidence": "70",
+          "exact": false
+        },
+        {
+          "field": "左侧按钮标记",
+          "expected": "Cut Out",
+          "region": {
+            "x": 0.705426,
+            "y": 0.465146,
+            "width": 0.091473,
+            "height": 0.025349
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "Cut Out",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "右侧按钮标记",
+          "expected": "Rev MC",
+          "region": {
+            "x": 0.834109,
+            "y": 0.461343,
+            "width": 0.082171,
+            "height": 0.025349
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "RevMC",
+          "confidence": "89",
+          "exact": true
+        },
+        {
+          "field": "仪表名称",
+          "expected": "AVOMETER EIGHT",
+          "region": {
+            "x": 0.417054,
+            "y": 0.518378,
+            "width": 0.255814,
+            "height": 0.026616
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "AVOMETER EIGHT",
+          "confidence": "93",
+          "exact": true
+        },
+        {
+          "field": "型号后缀",
+          "expected": "Mk.7",
+          "region": {
+            "x": 0.496124,
+            "y": 0.543726,
+            "width": 0.096124,
+            "height": 0.025349
+          },
+          "file": "meter-02.jpg",
+          "prefilled": false,
+          "text": "Mk.7",
+          "confidence": "72",
+          "exact": true
+        },
+        {
+          "field": "右侧旋钮标记",
+          "expected": "DC",
+          "region": {
+            "x": 0.728682,
+            "y": 0.617237,
+            "width": 0.04186,
+            "height": 0.019011
+          },
+          "file": "meter-02.jpg",
+          "prefilled": true,
+          "text": "DC",
+          "confidence": "95",
+          "exact": true
+        },
+        {
+          "field": "右接线端标记",
+          "expected": "COMMON",
+          "region": {
+            "x": 0.793798,
+            "y": 0.87706,
+            "width": 0.083721,
+            "height": 0.027883
+          },
+          "file": "meter-02.jpg",
+          "prefilled": false,
+          "text": "COMMON",
+          "confidence": "39",
+          "exact": true
+        },
+        {
+          "field": "频率单位",
+          "expected": "Hz",
+          "region": {
+            "x": 0.625731,
+            "y": 0.357333,
+            "width": 0.060986,
+            "height": 0.018286
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "Hz",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "旋钮关机标记",
+          "expected": "OFF",
+          "region": {
+            "x": 0.39599,
+            "y": 0.55619,
+            "width": 0.088555,
+            "height": 0.021333
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "OFF",
+          "confidence": "93",
+          "exact": true
+        },
+        {
+          "field": "显示数值",
+          "expected": "0.0",
+          "region": {
+            "x": 0.510443,
+            "y": 0.65981,
+            "width": 0.160401,
+            "height": 0.059429
+          },
+          "file": "meter-03.jpg",
+          "prefilled": false,
+          "text": "HH",
+          "confidence": "48",
+          "exact": false
+        },
+        {
+          "field": "左侧按键",
+          "expected": "ZERO",
+          "region": {
+            "x": 0.333333,
+            "y": 0.759238,
+            "width": 0.073517,
+            "height": 0.013333
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "ZERO",
+          "confidence": "96",
+          "exact": true
+        },
+        {
+          "field": "中间按键",
+          "expected": "INRUSH",
+          "region": {
+            "x": 0.451128,
+            "y": 0.758476,
+            "width": 0.087719,
+            "height": 0.013333
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "INRUSH",
+          "confidence": "92",
+          "exact": true
+        },
+        {
+          "field": "右侧按键",
+          "expected": "MIN MAX",
+          "region": {
+            "x": 0.577277,
+            "y": 0.758857,
+            "width": 0.090226,
+            "height": 0.012952
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "MIN MAX",
+          "confidence": "94",
+          "exact": true
+        },
+        {
+          "field": "品牌及型号",
+          "expected": "FLUKE 337",
+          "region": {
+            "x": 0.339181,
+            "y": 0.80381,
+            "width": 0.31746,
+            "height": 0.023619
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "FLUKE 337",
+          "confidence": "94",
+          "exact": true
+        },
+        {
+          "field": "仪表名称",
+          "expected": "TRUE RMS CLAMP METER",
+          "region": {
+            "x": 0.329992,
+            "y": 0.828952,
+            "width": 0.338346,
+            "height": 0.016762
+          },
+          "file": "meter-03.jpg",
+          "prefilled": true,
+          "text": "TRUE RMS CLAMP METER",
+          "confidence": "96",
+          "exact": true
+        }
+      ],
+      "csv": {
+        "filename": "VisionOps-读数表.csv",
+        "rows": 1,
+        "file": "meter-03.jpg",
+        "field": "手工核对值",
+        "value": "TEST-007"
+      }
+    }
+  ]
+}

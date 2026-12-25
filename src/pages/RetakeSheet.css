@@ -1,0 +1,217 @@
+.vb-case-dialog.rs-dialog {
+  width: min(720px, calc(100% - 24px));
+  max-width: 100%;
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+}
+.rs-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+.rs-dialog header {
+  padding: 18px 22px 0;
+  margin-bottom: 12px;
+}
+.rs-dialog header p,
+.rs-dialog .rs-privacy,
+.rs-dialog small,
+.rs-dialog .rs-actions span {
+  color: var(--vo-muted);
+  font-size: 14px;
+}
+.rs-dialog header p {
+  margin-top: 4px;
+}
+.rs-dialog .rs-warn,
+.rs-dialog header .rs-warn {
+  color: var(--vo-amber);
+}
+.rs-dialog > p {
+  padding: 0 22px 12px;
+}
+.rs-tools,
+.rs-actions,
+.rs-stamp,
+.rs-tools label,
+.rs-file {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.rs-tools,
+.rs-stamp {
+  justify-content: space-between;
+}
+.rs-tools {
+  padding: 0 22px 6px;
+}
+.rs-tools label,
+.rs-tools input {
+  cursor: pointer;
+}
+.rs-tools label {
+  min-height: 44px;
+}
+.rs-tools input {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--vo-mint);
+}
+.rs-scroll {
+  border-top: 1px solid var(--vo-line);
+  background: var(--vo-bg);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-inline: 22px;
+}
+.rs-scroll article {
+  padding: 18px 0;
+}
+.rs-scroll article + article {
+  border-top: 1px solid var(--vo-line);
+}
+.rs-task {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+.rs-frame {
+  position: relative;
+  flex: none;
+  max-width: 180px;
+  line-height: 0;
+}
+.rs-dialog .rs-frame img,
+.rs-print .rs-frame img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 190px;
+  object-fit: contain;
+  border-radius: 0;
+}
+.rs-mark {
+  position: absolute;
+  box-sizing: border-box;
+  outline: 1px solid #151810;
+  border: 2px solid #ffbd35;
+}
+.rs-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.rs-file {
+  align-items: baseline;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.rs-dialog .rs-file span {
+  color: var(--vo-mint);
+}
+.rs-text p {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 6px 0;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+.rs-credit {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  margin-top: 10px;
+  color: var(--vo-muted);
+}
+.rs-actions {
+  justify-content: flex-end;
+  margin-top: 14px;
+}
+.rs-actions span {
+  margin-right: auto;
+}
+.rs-actions .vb-button {
+  min-height: 40px;
+  font-size: 14px;
+  padding-inline: 12px;
+}
+.rs-print {
+  display: none;
+}
+@media screen and (max-width: 560px) {
+  .rs-dialog header,
+  .rs-dialog .rs-tools,
+  .rs-dialog > p,
+  .rs-scroll {
+    padding-inline: 14px;
+  }
+  .rs-dialog header h2 {
+    font-size: 19px;
+  }
+  .rs-task {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rs-frame {
+    justify-self: center;
+    max-width: 100%;
+  }
+  .rs-dialog .vb-button {
+    font-size: 14px;
+    padding-inline: 8px;
+    min-height: 44px;
+  }
+  .rs-tools label {
+    font-size: 14px;
+    gap: 6px;
+  }
+  .rs-actions {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+}
+@media print {
+  body:has(> .rs-print) > :not(.rs-print),
+  .rs-dialog[open],
+  .rs-dialog::backdrop {
+    display: none !important;
+  }
+  body:has(> .rs-print),
+  html:has(.rs-print) {
+    background: white !important;
+    color-scheme: light;
+    overflow: visible;
+    height: auto;
+    margin: 0;
+  }
+  .rs-print {
+    display: block;
+    color: #162522;
+    font:
+      11pt/1.5 'Microsoft YaHei',
+      sans-serif;
+  }
+  .rs-print h1 {
+    margin: 0 0 4mm;
+    font-size: 18pt;
+    break-after: avoid;
+  }
+  .rs-print article {
+    break-inside: avoid;
+    padding: 4mm 1mm;
+    border-top: 1px solid #88938d;
+  }
+  .rs-stamp {
+    margin-bottom: 3mm;
+    font-weight: 600;
+  }
+  .rs-print .rs-credit {
+    color: #445350;
+    font-size: 8pt;
+  }
+  .rs-print .rs-text p {
+    white-space: normal;
+    font-size: 13pt;
+  }
+}

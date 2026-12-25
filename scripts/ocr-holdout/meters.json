@@ -1,0 +1,241 @@
+[
+  {
+    "file": "meter-01.jpg",
+    "title": "Solid-state electricity meter",
+    "credit": "Skatebiker",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solid-state-electricity-meter.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Solid-state-electricity-meter.jpg",
+    "changes": "保留 Wikimedia Commons 原始 JPEG，仅更改本地文件名。",
+    "sha256": "8fbdf8db13652eef8d2104e80296b2b73143a188834a3938718536b8bdbd463b",
+    "lines": [
+      {
+        "field": "电压和频率",
+        "expected": "230V 50 Hz",
+        "region": {
+          "x": 0.272277,
+          "y": 0.496875,
+          "width": 0.128713,
+          "height": 0.021875
+        }
+      },
+      {
+        "field": "电流范围",
+        "expected": "5 - 65 A",
+        "region": {
+          "x": 0.273515,
+          "y": 0.51875,
+          "width": 0.087871,
+          "height": 0.016667
+        }
+      },
+      {
+        "field": "标准号",
+        "expected": "IEC 61036",
+        "region": {
+          "x": 0.273515,
+          "y": 0.535417,
+          "width": 0.111386,
+          "height": 0.01875
+        }
+      },
+      {
+        "field": "左侧标记",
+        "expected": "T6139",
+        "region": {
+          "x": 0.125,
+          "y": 0.522917,
+          "width": 0.092822,
+          "height": 0.023958
+        }
+      },
+      {
+        "field": "右上方编码",
+        "expected": "686-162-RK-80",
+        "region": {
+          "x": 0.413366,
+          "y": 0.496875,
+          "width": 0.159653,
+          "height": 0.020833
+        }
+      },
+      {
+        "field": "中部标记",
+        "expected": "B6L5",
+        "region": {
+          "x": 0.193069,
+          "y": 0.58125,
+          "width": 0.095297,
+          "height": 0.028125
+        }
+      }
+    ]
+  },
+  {
+    "file": "meter-02.jpg",
+    "title": "AVO Model 8 Mk7 P4 by Megger",
+    "credit": "Megger Ltd.",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AVO_Model_8_Mk7_P4_by_Megger.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/AVO_Model_8_Mk7_P4_by_Megger.jpg",
+    "changes": "保留 Wikimedia Commons 原始 JPEG，仅更改本地文件名。",
+    "sha256": "51c88f1fc26be5578eb6c580d55c10fcf7fce63e1abce45b09f543a6307d0cfc",
+    "lines": [
+      {
+        "field": "左侧按钮标记",
+        "expected": "Cut Out",
+        "region": {
+          "x": 0.705426,
+          "y": 0.465146,
+          "width": 0.091473,
+          "height": 0.025349
+        }
+      },
+      {
+        "field": "右侧按钮标记",
+        "expected": "Rev MC",
+        "region": {
+          "x": 0.834109,
+          "y": 0.461343,
+          "width": 0.082171,
+          "height": 0.025349
+        }
+      },
+      {
+        "field": "仪表名称",
+        "expected": "AVOMETER EIGHT",
+        "region": {
+          "x": 0.417054,
+          "y": 0.518378,
+          "width": 0.255814,
+          "height": 0.026616
+        }
+      },
+      {
+        "field": "型号后缀",
+        "expected": "Mk.7",
+        "region": {
+          "x": 0.496124,
+          "y": 0.543726,
+          "width": 0.096124,
+          "height": 0.025349
+        }
+      },
+      {
+        "field": "右侧旋钮标记",
+        "expected": "DC",
+        "region": {
+          "x": 0.728682,
+          "y": 0.617237,
+          "width": 0.04186,
+          "height": 0.019011
+        }
+      },
+      {
+        "field": "右接线端标记",
+        "expected": "COMMON",
+        "region": {
+          "x": 0.793798,
+          "y": 0.87706,
+          "width": 0.083721,
+          "height": 0.027883
+        }
+      }
+    ]
+  },
+  {
+    "file": "meter-03.jpg",
+    "title": "Clampmeter Fluke 337",
+    "credit": "Harke",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clampmeter_Fluke_337.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Clampmeter_Fluke_337.jpg",
+    "changes": "保留 Wikimedia Commons 原始 JPEG，仅更改本地文件名。",
+    "sha256": "bee9b4ad42544e9dc4b7abea1b593368bbdc8c5f4e804e5d9437d610bc132d09",
+    "lines": [
+      {
+        "field": "频率单位",
+        "expected": "Hz",
+        "region": {
+          "x": 0.625731,
+          "y": 0.357333,
+          "width": 0.060986,
+          "height": 0.018286
+        }
+      },
+      {
+        "field": "旋钮关机标记",
+        "expected": "OFF",
+        "region": {
+          "x": 0.39599,
+          "y": 0.55619,
+          "width": 0.088555,
+          "height": 0.021333
+        }
+      },
+      {
+        "field": "显示数值",
+        "expected": "0.0",
+        "region": {
+          "x": 0.510443,
+          "y": 0.65981,
+          "width": 0.160401,
+          "height": 0.059429
+        }
+      },
+      {
+        "field": "左侧按键",
+        "expected": "ZERO",
+        "region": {
+          "x": 0.333333,
+          "y": 0.759238,
+          "width": 0.073517,
+          "height": 0.013333
+        }
+      },
+      {
+        "field": "中间按键",
+        "expected": "INRUSH",
+        "region": {
+          "x": 0.451128,
+          "y": 0.758476,
+          "width": 0.087719,
+          "height": 0.013333
+        }
+      },
+      {
+        "field": "右侧按键",
+        "expected": "MIN MAX",
+        "region": {
+          "x": 0.577277,
+          "y": 0.758857,
+          "width": 0.090226,
+          "height": 0.012952
+        }
+      },
+      {
+        "field": "品牌及型号",
+        "expected": "FLUKE 337",
+        "region": {
+          "x": 0.339181,
+          "y": 0.80381,
+          "width": 0.31746,
+          "height": 0.023619
+        }
+      },
+      {
+        "field": "仪表名称",
+        "expected": "TRUE RMS CLAMP METER",
+        "region": {
+          "x": 0.329992,
+          "y": 0.828952,
+          "width": 0.338346,
+          "height": 0.016762
+        }
+      }
+    ]
+  }
+]

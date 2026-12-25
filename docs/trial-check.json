@@ -1,0 +1,180 @@
+{
+  "scope": "离线逐张验证四组试用案例。首张标记补拍，其余确认可用，验证指引、来源、建议与下载内容。复核选择仅用于测试。",
+  "html": "VisionOps.html",
+  "sha256": "57e8121c0c2b63f75acaa748d3734bc7930c017b58c11fdad09de275dd0c8b40",
+  "sources": "public/demo/field-cases/sources.json",
+  "runs": [
+    {
+      "engine": "chromium",
+      "passed": true,
+      "version": "151.0.7922.34",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "touch": false,
+      "confirmedSwitches": 3,
+      "externalRequests": 0,
+      "cases": [
+        {
+          "title": "夜间仓储",
+          "photos": 3,
+          "guides": 3,
+          "sourcePairs": 0,
+          "suggestion": "退后取景，拍全两扇门及门前地面，保留门框两侧。",
+          "maxScrollWidth": 1280,
+          "csv": [
+            {
+              "filename": "VisionOps-夜间仓储-复核记录.csv",
+              "rows": 3
+            },
+            {
+              "filename": "VisionOps-夜间仓储-补拍清单.csv",
+              "rows": 1
+            }
+          ]
+        },
+        {
+          "title": "设备铭牌与仪表",
+          "photos": 4,
+          "guides": 4,
+          "sourcePairs": 4,
+          "suggestion": "正对电机铭牌拍摄，避开反光，拍清 V 和 Hz 两栏的完整数值。",
+          "maxScrollWidth": 1280,
+          "csv": [
+            {
+              "filename": "VisionOps-设备铭牌与仪表-复核记录.csv",
+              "rows": 4
+            },
+            {
+              "filename": "VisionOps-设备铭牌与仪表-补拍清单.csv",
+              "rows": 1
+            }
+          ]
+        },
+        {
+          "title": "户外设施巡检",
+          "photos": 4,
+          "guides": 4,
+          "sourcePairs": 4,
+          "suggestion": "从上方拍全圆形井盖，四周各留一圈路面，拍清接缝。",
+          "maxScrollWidth": 1280,
+          "csv": [
+            {
+              "filename": "VisionOps-户外设施巡检-复核记录.csv",
+              "rows": 4
+            },
+            {
+              "filename": "VisionOps-户外设施巡检-补拍清单.csv",
+              "rows": 1
+            }
+          ]
+        },
+        {
+          "title": "砌体外观验收",
+          "photos": 4,
+          "guides": 4,
+          "sourcePairs": 4,
+          "suggestion": "正对红砖墙取景，靠近拍清横竖灰缝交接处和相邻砖边。",
+          "maxScrollWidth": 1280,
+          "csv": [
+            {
+              "filename": "VisionOps-砌体外观验收-复核记录.csv",
+              "rows": 4
+            },
+            {
+              "filename": "VisionOps-砌体外观验收-补拍清单.csv",
+              "rows": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "passed": true,
+      "version": "27.2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "confirmedSwitches": 3,
+      "externalRequests": 0,
+      "cases": [
+        {
+          "title": "夜间仓储",
+          "photos": 3,
+          "guides": 3,
+          "sourcePairs": 0,
+          "suggestion": "退后取景，拍全两扇门及门前地面，保留门框两侧。",
+          "maxScrollWidth": 390,
+          "csv": [
+            {
+              "filename": "VisionOps-夜间仓储-复核记录.csv",
+              "rows": 3
+            },
+            {
+              "filename": "VisionOps-夜间仓储-补拍清单.csv",
+              "rows": 1
+            }
+          ]
+        },
+        {
+          "title": "设备铭牌与仪表",
+          "photos": 4,
+          "guides": 4,
+          "sourcePairs": 4,
+          "suggestion": "正对电机铭牌拍摄，避开反光，拍清 V 和 Hz 两栏的完整数值。",
+          "maxScrollWidth": 390,
+          "csv": [
+            {
+              "filename": "VisionOps-设备铭牌与仪表-复核记录.csv",
+              "rows": 4
+            },
+            {
+              "filename": "VisionOps-设备铭牌与仪表-补拍清单.csv",
+              "rows": 1
+            }
+          ]
+        },
+        {
+          "title": "户外设施巡检",
+          "photos": 4,
+          "guides": 4,
+          "sourcePairs": 4,
+          "suggestion": "从上方拍全圆形井盖，四周各留一圈路面，拍清接缝。",
+          "maxScrollWidth": 390,
+          "csv": [
+            {
+              "filename": "VisionOps-户外设施巡检-复核记录.csv",
+              "rows": 4
+            },
+            {
+              "filename": "VisionOps-户外设施巡检-补拍清单.csv",
+              "rows": 1
+            }
+          ]
+        },
+        {
+          "title": "砌体外观验收",
+          "photos": 4,
+          "guides": 4,
+          "sourcePairs": 4,
+          "suggestion": "正对红砖墙取景，靠近拍清横竖灰缝交接处和相邻砖边。",
+          "maxScrollWidth": 390,
+          "csv": [
+            {
+              "filename": "VisionOps-砌体外观验收-复核记录.csv",
+              "rows": 4
+            },
+            {
+              "filename": "VisionOps-砌体外观验收-补拍清单.csv",
+              "rows": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

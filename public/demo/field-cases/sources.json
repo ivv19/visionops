@@ -1,0 +1,136 @@
+{
+  "equipment": [
+    {
+      "file": "equipment-01.webp",
+      "name": "电机铭牌.webp",
+      "title": "Motor nameplate Malmbergs",
+      "credit": "Olgailga2",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Motor_nameplate_Malmbergs.jpg",
+      "changes": "缩放并转码为 WebP"
+    },
+    {
+      "file": "equipment-02.webp",
+      "name": "机件铭牌（模拟低照度）.webp",
+      "title": "Motor Nameplate",
+      "credit": "tony_duell",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Motor_Nameplate.jpg",
+      "changes": "缩放并转码为 WebP，额外压暗以模拟低照度"
+    },
+    {
+      "file": "equipment-03.webp",
+      "name": "温压表（模拟失焦）.webp",
+      "title": "A pressure gauge attached to a heating system",
+      "credit": "Shixart1985",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_pressure_gauge_attached_to_a_heating_system.jpg",
+      "changes": "缩放并转码为 WebP，额外施加高斯模糊以模拟失焦"
+    },
+    {
+      "file": "equipment-04.webp",
+      "name": "制动管压力表.webp",
+      "title": "Pressure gauge of brake pipe",
+      "credit": "Fumikas Sagisavas",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pressure_gauge_of_brake_pipe.jpg",
+      "changes": "缩放并转码为 WebP"
+    }
+  ],
+  "infrastructure": [
+    {
+      "file": "infrastructure-01.webp",
+      "name": "路面井盖.webp",
+      "title": "Oldenburg Straßenablauf Achternstraße",
+      "credit": "Anaconda74",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldenburg_Stra%C3%9Fenablauf_Achternstra%C3%9Fe.JPG",
+      "changes": "缩放并转码为 WebP"
+    },
+    {
+      "file": "infrastructure-02.webp",
+      "name": "路侧排水沟（模拟低照度）.webp",
+      "title": "Storm drain Summit NJ behind houses",
+      "credit": "Tomwsulcer",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Storm_drain_Summit_NJ_behind_houses.jpg",
+      "changes": "缩放并转码为 WebP，额外压暗以模拟低照度"
+    },
+    {
+      "file": "infrastructure-03.webp",
+      "name": "消防栓（模拟失焦）.webp",
+      "title": "Red fire hydrant in Lisbon 01",
+      "credit": "MonkeyMyshkin from Cambridge, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_fire_hydrant_in_Lisbon_01.jpg",
+      "changes": "缩放并转码为 WebP，额外施加高斯模糊以模拟失焦"
+    },
+    {
+      "file": "infrastructure-04.webp",
+      "name": "通信井盖.webp",
+      "title": "Manhole Cover - Post Office Copper Telephone Cable Pit",
+      "credit": "FirstPrinciples",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manhole_Cover_-_Post_Office_Copper_Telephone_Cable_Pit.jpg",
+      "changes": "缩放并转码为 WebP"
+    }
+  ],
+  "masonry": [
+    {
+      "file": "masonry-01.jpg",
+      "name": "红砖灰缝.jpg",
+      "title": "087 Red brick wall background, brick wall texture free photo with attribution",
+      "credit": "Marek Slusarczyk (Tupungato)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:087_Red_brick_wall_background,_brick_wall_texture_free_photo_with_attribution.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/087_Red_brick_wall_background%2C_brick_wall_texture_free_photo_with_attribution.jpg/960px-087_Red_brick_wall_background%2C_brick_wall_texture_free_photo_with_attribution.jpg",
+      "sha256": "1a76772e1efab6073f5c85975bdb7488410a9485dd8a3edf73abc9ee5092f237",
+      "changes": "直接使用 Wikimedia 的 JPG 缩略图，未再编辑"
+    },
+    {
+      "file": "masonry-02.jpg",
+      "name": "砖面细部.jpg",
+      "title": "Brick Wall Building",
+      "credit": "Bango Textures",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brick_Wall_Building.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Brick_Wall_Building.jpg/960px-Brick_Wall_Building.jpg",
+      "sha256": "173c1f7a0ba362fff21b2980b59bd95048d13ff3a9fd1d1a24004a1cfa391a24",
+      "changes": "直接使用 Wikimedia 的 JPG 缩略图，未再编辑"
+    },
+    {
+      "file": "masonry-03.jpg",
+      "name": "门洞全景.jpg",
+      "title": "Dudzele Lentestraat 1 R08",
+      "credit": "Marc Ryckaert",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dudzele_Lentestraat_1_R08.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Dudzele_Lentestraat_1_R08.jpg/960px-Dudzele_Lentestraat_1_R08.jpg",
+      "sha256": "2beaf7048654ae16067b9b256d1b7a6b5ae745e67fea36a4b00ff1b68870ad45",
+      "changes": "直接使用 Wikimedia 的 JPG 缩略图，未再编辑"
+    },
+    {
+      "file": "masonry-04.jpg",
+      "name": "门侧墙面裂缝.jpg",
+      "title": "Saltfleetby, All Saints church, cracks under tower",
+      "credit": "Jules & Jenny",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saltfleetby,_All_Saints_church,_cracks_under_tower.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Saltfleetby%2C_All_Saints_church%2C_cracks_under_tower.jpg/960px-Saltfleetby%2C_All_Saints_church%2C_cracks_under_tower.jpg",
+      "sha256": "78cc3f11f34a58af326ae9253784864294972aa11610c1f5df8483d01cacbd33",
+      "changes": "直接使用 Wikimedia 的 JPG 缩略图，未再编辑"
+    }
+  ]
+}

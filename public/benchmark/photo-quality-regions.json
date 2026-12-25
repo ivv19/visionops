@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "command": "node scripts/benchmark-photo-regions.mjs",
+  "method": {
+    "browser": "HeadlessChrome/151.0.7922.34",
+    "dataset": "Four unmodified-for-quality trial fixtures derived from real Wikimedia Commons photographs. The fixtures were resized and encoded as WebP before inclusion in the demo.",
+    "sampleCount": 4,
+    "pairCount": 16,
+    "measurementCount": 32,
+    "rule": {
+      "darkPixelBelowLuma": 48,
+      "darkPixelPercentAtLeast": 60,
+      "analysisLongestEdge": 256
+    },
+    "intervention": "Multiply the original 8-bit RGB code values inside each fixed rectangle by the selected exposure factor. Re-encode as lossless PNG and verify the number of changed decoded pixels outside the rectangle is zero. Analyze the whole frame and the same crop through the production browser pipeline.",
+    "limitation": "Manually chosen rectangles and synthetic localized darkening characterize the threshold's behavior. This small sample does not estimate field accuracy, task readability, or physical low-light/camera performance."
+  },
+  "sources": [
+    {
+      "file": "equipment-01.webp",
+      "name": "电机铭牌.webp",
+      "title": "Motor nameplate Malmbergs",
+      "credit": "Olgailga2",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Motor_nameplate_Malmbergs.jpg",
+      "changes": "缩放并转码为 WebP",
+      "id": "equipment-01",
+      "target": "Motor nameplate frame and kW rows",
+      "region": {
+        "x": 0.12,
+        "y": 0.47,
+        "width": 0.4,
+        "height": 0.2
+      },
+      "sha256": "483ba1feda71150847cbd30bef1a6944815c05262038a23f5ee3d979ae6cc90d"
+    },
+    {
+      "file": "equipment-04.webp",
+      "name": "制动管压力表.webp",
+      "title": "Pressure gauge of brake pipe",
+      "credit": "Fumikas Sagisavas",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pressure_gauge_of_brake_pipe.jpg",
+      "changes": "缩放并转码为 WebP",
+      "id": "equipment-04",
+      "target": "Brake-pressure gauge dial",
+      "region": {
+        "x": 0.35,
+        "y": 0.14,
+        "width": 0.25,
+        "height": 0.34
+      },
+      "sha256": "78b46c9cc4d0dd0c06481cb8b6075ae2162c8cefe36e274c56b43b103a5d4c83"
+    },
+    {
+      "file": "infrastructure-01.webp",
+      "name": "路面井盖.webp",
+      "title": "Oldenburg Straßenablauf Achternstraße",
+      "credit": "Anaconda74",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldenburg_Stra%C3%9Fenablauf_Achternstra%C3%9Fe.JPG",
+      "changes": "缩放并转码为 WebP",
+      "id": "infrastructure-01",
+      "target": "Central manhole cover relief",
+      "region": {
+        "x": 0.35,
+        "y": 0.26,
+        "width": 0.29,
+        "height": 0.31
+      },
+      "sha256": "9b270134e59cd8f4338de78e4968cf8e9e7b4ca87d94c0ef7e1d5627dfe68d38"
+    },
+    {
+      "file": "infrastructure-04.webp",
+      "name": "通信井盖.webp",
+      "title": "Manhole Cover - Post Office Copper Telephone Cable Pit",
+      "credit": "FirstPrinciples",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manhole_Cover_-_Post_Office_Copper_Telephone_Cable_Pit.jpg",
+      "changes": "缩放并转码为 WebP",
+      "id": "infrastructure-04",
+      "target": "Raised P.O. lettering on a cable-pit cover",
+      "region": {
+        "x": 0.23,
+        "y": 0.43,
+        "width": 0.13,
+        "height": 0.11
+      },
+      "sha256": "2e729906f78a9c02f3db35476ccd34173fa91efbac82dca9f33d5ab5991ccc6d"
+    }
+  ],
+  "groups": [
+    {
+      "id": "source",
+      "exposureFactor": 1,
+      "sampleCount": 4,
+      "wholeAlerts": 0,
+      "regionAlerts": 0,
+      "regionOnlyAlerts": 0,
+      "medianWholeDarkPercent": 1.29,
+      "medianRegionDarkPercent": 6.03
+    },
+    {
+      "id": "local-dim",
+      "exposureFactor": 0.55,
+      "sampleCount": 4,
+      "wholeAlerts": 0,
+      "regionAlerts": 0,
+      "regionOnlyAlerts": 0,
+      "medianWholeDarkPercent": 1.7,
+      "medianRegionDarkPercent": 12.36
+    },
+    {
+      "id": "local-dark",
+      "exposureFactor": 0.35,
+      "sampleCount": 4,
+      "wholeAlerts": 0,
+      "regionAlerts": 0,
+      "regionOnlyAlerts": 0,
+      "medianWholeDarkPercent": 3.94,
+      "medianRegionDarkPercent": 37.69
+    },
+    {
+      "id": "local-severe",
+      "exposureFactor": 0.18,
+      "sampleCount": 4,
+      "wholeAlerts": 0,
+      "regionAlerts": 4,
+      "regionOnlyAlerts": 4,
+      "medianWholeDarkPercent": 9.55,
+      "medianRegionDarkPercent": 100
+    }
+  ],
+  "records": [
+    {
+      "fixtureId": "equipment-01",
+      "treatmentId": "source",
+      "imageSize": {
+        "width": 960,
+        "height": 516
+      },
+      "regionPixels": {
+        "left": 115,
+        "top": 243,
+        "width": 384,
+        "height": 103
+      },
+      "regionAreaPercent": 7.9845,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 111.6955,
+        "darkPercent": 21.6033,
+        "blurScore": 4347.7631,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 122.3826,
+        "darkPercent": 18.4386,
+        "blurScore": 3142.3666,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "equipment-01",
+      "treatmentId": "local-dim",
+      "imageSize": {
+        "width": 960,
+        "height": 516
+      },
+      "regionPixels": {
+        "left": 115,
+        "top": 243,
+        "width": 384,
+        "height": 103
+      },
+      "regionAreaPercent": 7.9845,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 107.2745,
+        "darkPercent": 22.611,
+        "blurScore": 3864.9332,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 67.1257,
+        "darkPercent": 26.1606,
+        "blurScore": 953.3968,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "equipment-01",
+      "treatmentId": "local-dark",
+      "imageSize": {
+        "width": 960,
+        "height": 516
+      },
+      "regionPixels": {
+        "left": 115,
+        "top": 243,
+        "width": 384,
+        "height": 103
+      },
+      "regionAreaPercent": 7.9845,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 105.3053,
+        "darkPercent": 24.0433,
+        "blurScore": 3740.7283,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 42.5118,
+        "darkPercent": 36.8093,
+        "blurScore": 387.0637,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "equipment-01",
+      "treatmentId": "local-severe",
+      "imageSize": {
+        "width": 960,
+        "height": 516
+      },
+      "regionPixels": {
+        "left": 115,
+        "top": 243,
+        "width": 384,
+        "height": 103
+      },
+      "regionAreaPercent": 7.9845,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 103.6306,
+        "darkPercent": 28.6345,
+        "blurScore": 3679.6386,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 21.57,
+        "darkPercent": 100,
+        "blurScore": 104.1068,
+        "issues": [
+          "dark"
+        ]
+      }
+    },
+    {
+      "fixtureId": "equipment-04",
+      "treatmentId": "source",
+      "imageSize": {
+        "width": 960,
+        "height": 720
+      },
+      "regionPixels": {
+        "left": 336,
+        "top": 101,
+        "width": 240,
+        "height": 245
+      },
+      "regionAreaPercent": 8.5069,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 156.2622,
+        "darkPercent": 1.7212,
+        "blurScore": 957.527,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 125.2002,
+        "darkPercent": 11.7143,
+        "blurScore": 3920.5765,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "equipment-04",
+      "treatmentId": "local-dim",
+      "imageSize": {
+        "width": 960,
+        "height": 720
+      },
+      "regionPixels": {
+        "left": 336,
+        "top": 101,
+        "width": 240,
+        "height": 245
+      },
+      "regionAreaPercent": 8.5069,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 151.4545,
+        "darkPercent": 2.4943,
+        "blurScore": 826.424,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 68.5927,
+        "darkPercent": 22.0221,
+        "blurScore": 1187.1735,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "equipment-04",
+      "treatmentId": "local-dark",
+      "imageSize": {
+        "width": 960,
+        "height": 720
+      },
+      "regionPixels": {
+        "left": 336,
+        "top": 101,
+        "width": 240,
+        "height": 245
+      },
+      "regionAreaPercent": 8.5069,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 149.334,
+        "darkPercent": 4.9988,
+        "blurScore": 800.0641,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 43.6225,
+        "darkPercent": 45.1241,
+        "blurScore": 482.3261,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "equipment-04",
+      "treatmentId": "local-severe",
+      "imageSize": {
+        "width": 960,
+        "height": 720
+      },
+      "regionPixels": {
+        "left": 336,
+        "top": 101,
+        "width": 240,
+        "height": 245
+      },
+      "regionAreaPercent": 8.5069,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 147.5042,
+        "darkPercent": 9.432,
+        "blurScore": 793.1096,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 22.0659,
+        "darkPercent": 100,
+        "blurScore": 128.5705,
+        "issues": [
+          "dark"
+        ]
+      }
+    },
+    {
+      "fixtureId": "infrastructure-01",
+      "treatmentId": "source",
+      "imageSize": {
+        "width": 960,
+        "height": 720
+      },
+      "regionPixels": {
+        "left": 336,
+        "top": 187,
+        "width": 278,
+        "height": 223
+      },
+      "regionAreaPercent": 8.969,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 141.1505,
+        "darkPercent": 0.8647,
+        "blurScore": 1821.037,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 155.5866,
+        "darkPercent": 0.343,
+        "blurScore": 872.7287,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "infrastructure-01",
+      "treatmentId": "local-dim",
+      "imageSize": {
+        "width": 960,
+        "height": 720
+      },
+      "regionPixels": {
+        "left": 336,
+        "top": 187,
+        "width": 278,
+        "height": 223
+      },
+      "regionAreaPercent": 8.969,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 134.8554,
+        "darkPercent": 0.9033,
+        "blurScore": 1742.0487,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 85.3611,
+        "darkPercent": 0.8956,
+        "blurScore": 265.4033,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "infrastructure-01",
+      "treatmentId": "local-dark",
+      "imageSize": {
+        "width": 960,
+        "height": 720
+      },
+      "regionPixels": {
+        "left": 336,
+        "top": 187,
+        "width": 278,
+        "height": 223
+      },
+      "regionAreaPercent": 8.969,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 132.0598,
+        "darkPercent": 2.887,
+        "blurScore": 1736.3614,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 54.1571,
+        "darkPercent": 26.532,
+        "blurScore": 108.9422,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "infrastructure-01",
+      "treatmentId": "local-severe",
+      "imageSize": {
+        "width": 960,
+        "height": 720
+      },
+      "regionPixels": {
+        "left": 336,
+        "top": 187,
+        "width": 278,
+        "height": 223
+      },
+      "regionAreaPercent": 8.969,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 129.6936,
+        "darkPercent": 9.672,
+        "blurScore": 1745.4505,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 27.7464,
+        "darkPercent": 100,
+        "blurScore": 30.5843,
+        "issues": [
+          "dark",
+          "blur"
+        ]
+      }
+    },
+    {
+      "fixtureId": "infrastructure-04",
+      "treatmentId": "source",
+      "imageSize": {
+        "width": 960,
+        "height": 468
+      },
+      "regionPixels": {
+        "left": 221,
+        "top": 201,
+        "width": 125,
+        "height": 52
+      },
+      "regionAreaPercent": 1.4468,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 152.4673,
+        "darkPercent": 0.125,
+        "blurScore": 2139.3486,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 147.5054,
+        "darkPercent": 0.1692,
+        "blurScore": 10059.1428,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "infrastructure-04",
+      "treatmentId": "local-dim",
+      "imageSize": {
+        "width": 960,
+        "height": 468
+      },
+      "regionPixels": {
+        "left": 221,
+        "top": 201,
+        "width": 125,
+        "height": 52
+      },
+      "regionAreaPercent": 1.4468,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 151.5057,
+        "darkPercent": 0.125,
+        "blurScore": 2121.9334,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 80.9206,
+        "darkPercent": 2.7077,
+        "blurScore": 3045.754,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "infrastructure-04",
+      "treatmentId": "local-dark",
+      "imageSize": {
+        "width": 960,
+        "height": 468
+      },
+      "regionPixels": {
+        "left": 221,
+        "top": 201,
+        "width": 125,
+        "height": 52
+      },
+      "regionAreaPercent": 1.4468,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 151.0782,
+        "darkPercent": 0.5094,
+        "blurScore": 2124.2231,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 51.3226,
+        "darkPercent": 38.5692,
+        "blurScore": 1230.418,
+        "issues": []
+      }
+    },
+    {
+      "fixtureId": "infrastructure-04",
+      "treatmentId": "local-severe",
+      "imageSize": {
+        "width": 960,
+        "height": 468
+      },
+      "regionPixels": {
+        "left": 221,
+        "top": 201,
+        "width": 125,
+        "height": 52
+      },
+      "regionAreaPercent": 1.4468,
+      "outsideChangedPixels": 0,
+      "whole": {
+        "meanLuma": 150.7148,
+        "darkPercent": 1.4656,
+        "blurScore": 2131.0444,
+        "issues": []
+      },
+      "region": {
+        "meanLuma": 26.1985,
+        "darkPercent": 100,
+        "blurScore": 327.4202,
+        "issues": [
+          "dark"
+        ]
+      }
+    }
+  ]
+}

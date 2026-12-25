@@ -1,0 +1,72 @@
+.vb-region-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.vb-region-editing {
+  overflow: hidden;
+  cursor: crosshair;
+  pointer-events: auto;
+  touch-action: none;
+  user-select: none;
+}
+
+.vb-region-outline {
+  position: absolute;
+  border: 2px solid var(--vo-mint);
+  box-shadow: inset 0 0 0 1px #0d1516;
+  pointer-events: none;
+}
+
+.vb-region-editing .vb-region-outline {
+  box-shadow:
+    inset 0 0 0 1px #0d1516,
+    0 0 0 100vmax #0d151669;
+}
+
+.vb-region-controls {
+  display: grid;
+  gap: 10px;
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--vo-line);
+  background: var(--vo-panel);
+}
+
+.vb-region-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(82px, 1fr));
+  gap: 8px;
+}
+
+.vb-region-field {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  color: var(--vo-muted);
+  font-size: 0.875rem;
+}
+
+.vb-region-field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 38px;
+  padding: 4px 8px;
+  border: 1px solid var(--vo-line);
+  border-radius: 6px;
+  background: var(--vo-canvas);
+  color: var(--vo-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.vb-region-validation {
+  color: var(--vo-amber);
+  font-size: 0.875rem;
+}
+
+.vb-region-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
